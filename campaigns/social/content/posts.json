@@ -1,0 +1,297 @@
+[
+  {
+    "id": "w1-launch",
+    "week": 1, "day": "mon", "theme": "Launch", "pillar": "brand",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Admissions in one register. Fees in a spreadsheet. Attendance on paper. Behaviour notes in a teacher's diary.\n\nMost schools run on information that never meets.\n\nEldermin brings admissions, academics, finance and student development into one connected school operating system, so your team spends less time gathering updates and more time on what matters: your learners.\n\nExplore the platform: {link}",
+    "link": "/",
+    "hashtags": ["#SchoolManagement", "#EdTech", "#SchoolLeadership", "#Pakistan", "#Education", "#SchoolERP"],
+    "visual": { "template": "statement", "eyebrow": "The intelligent school operating system", "headline": "Every part of your school.", "accent": "Better connected.", "sub": "Admissions · Academics · Finance · Student development" }
+  },
+  {
+    "id": "w1-modules",
+    "week": 1, "day": "tue", "theme": "Launch", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "17 modules. One school.\n\nFoundation, People, Finance, Admissions, Academics, Students and Intelligence: every module shares the same records, so information entered once is available wherever your team needs it.\n\nYou don't have to switch everything on at once. Start with the workflows that matter most to your school and grow from there.\n\nSee all 17 modules: {link}",
+    "link": "/modules",
+    "hashtags": ["#SchoolERP", "#EdTech", "#SchoolManagement", "#DigitalSchool", "#Education"],
+    "visual": { "template": "screenshot", "eyebrow": "17 connected modules", "headline": "Start with what you need.", "accent": "Grow into the rest.", "image": "screenshots/foundation/apps-modules.png" }
+  },
+  {
+    "id": "w1-founder",
+    "week": 1, "day": "thu", "theme": "Launch", "pillar": "people",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Eldermin wasn't designed in a boardroom. It was shaped inside a school.\n\nOur founder, Atiq ur Rehman Ayubi, is a Karachi-based educator, designer and trainer, and the founder of The Deenway School and i9 Experts. Years of running a school and building digital systems taught him where school workflows break, and what it takes to fix them.\n\n\"Most of what I know I've learned through doing.\"\n\nThat is why Eldermin focuses on practical workflows, thoughtful design and the development of the whole child.\n\nMeet the people behind Eldermin: {link}",
+    "link": "/about",
+    "hashtags": ["#BuiltByEducators", "#EdTech", "#Founder", "#Karachi", "#SchoolLeadership"],
+    "visual": { "template": "photo", "eyebrow": "Built by educators", "headline": "“Most of what I know I've learned through doing.”", "sub": "Atiq ur Rehman Ayubi · Founder, CEO & CTO", "image": "assets/founder.png" }
+  },
+  {
+    "id": "w1-signs",
+    "week": 1, "day": "sat", "theme": "Launch", "pillar": "insight",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Is your school running on disconnected information? Four signs to look for:\n\n1. The same student details are typed into more than one register.\n2. Preparing the fee defaulters list takes a whole day.\n3. Leadership waits for updates instead of seeing them.\n4. Parents hear about a problem after it has grown.\n\nIf two or more sound familiar, a connected system will save your team real time.\n\nSee how a connected school works: {link}",
+    "link": "/product",
+    "hashtags": ["#SchoolManagement", "#SchoolAdmin", "#Principals", "#EdTech", "#Education"],
+    "visual": { "template": "checklist", "eyebrow": "A quick self-check", "headline": "4 signs your school runs on disconnected information", "items": ["Student details typed into more than one register", "The defaulters list takes a whole day", "Leadership waits for updates", "Parents hear about problems late"] }
+  },
+
+  {
+    "id": "w2-leaders",
+    "week": 2, "day": "mon", "theme": "School leaders", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Lead with the full picture.\n\nCampuses, people, finances and learning, in one conversation. The Eldermin executive dashboard gives principals and directors a connected view of the whole institution, with role-based access so every team sees what it needs.\n\nSpend less time gathering updates and more time acting on them.\n\nTake a closer look: {link}",
+    "link": "/product",
+    "hashtags": ["#SchoolLeadership", "#Principals", "#EdTech", "#SchoolManagement", "#Dashboard"],
+    "visual": { "template": "screenshot", "eyebrow": "For school leaders", "headline": "Lead with", "accent": "the full picture.", "image": "screenshots/foundation/executive-dashboard.png" }
+  },
+  {
+    "id": "w2-updates",
+    "week": 2, "day": "tue", "theme": "School leaders", "pillar": "insight",
+    "platforms": ["linkedin", "facebook", "whatsapp"],
+    "copy": "How many messages does it take to answer \"How is the school doing this week?\"\n\nA call to accounts. A WhatsApp to the coordinator. A spreadsheet from admissions. By the time the picture is complete, it is already out of date.\n\nWhen every department works on the same records, the answer is already on your dashboard: attendance, collections, admissions and academic progress, kept current by the people doing the work.\n\nStop chasing updates. Start acting on them: {link}",
+    "link": "/product",
+    "hashtags": ["#SchoolLeadership", "#Principals", "#SchoolManagement", "#EdTech"],
+    "visual": { "template": "statement", "eyebrow": "For principals and directors", "headline": "Stop chasing updates.", "accent": "Start acting on them.", "sub": "One connected view of your whole school" }
+  },
+  {
+    "id": "w2-intelligence",
+    "week": 2, "day": "thu", "theme": "School leaders", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Your school already holds the answers. They're just spread across modules.\n\nEldermin Data Intelligence explores information across admissions, academics, finance and student development, with AI-assisted report insights to help leadership spot what needs attention.\n\nAvailable on the Growth and Enterprise plans.\n\nExplore Data Intelligence: {link}",
+    "link": "/modules?category=Intelligence",
+    "hashtags": ["#DataDriven", "#AIinEducation", "#SchoolLeadership", "#EdTech", "#Analytics"],
+    "visual": { "template": "screenshot", "eyebrow": "Data Intelligence", "headline": "Better school decisions,", "accent": "backed by your own data.", "image": "screenshots/intelligence/analytics-overview.png" }
+  },
+  {
+    "id": "w2-governance",
+    "week": 2, "day": "sat", "theme": "School leaders", "pillar": "product",
+    "platforms": ["linkedin", "facebook"],
+    "copy": "Approvals shouldn't live in someone's inbox.\n\nWith Eldermin's Compliance & Governance and Documents & Workflow modules, policies, committee records and approvals follow a clear path from submission to sign-off, with electronic signatures and audit logs along the way.\n\nAccountability, built into the everyday.\n\nLearn more: {link}",
+    "link": "/modules?category=Foundation",
+    "hashtags": ["#SchoolGovernance", "#Compliance", "#SchoolLeadership", "#EdTech"],
+    "visual": { "template": "screenshot", "eyebrow": "Documents & Workflow", "headline": "From submission", "accent": "to sign-off.", "image": "screenshots/foundation/documents-workflow.png" }
+  },
+
+  {
+    "id": "w3-pipeline",
+    "week": 3, "day": "mon", "theme": "Admissions season", "pillar": "insight",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Admissions season is here.\n\nEvery enquiry is a family deciding where their child will grow. When enquiries sit in notebooks, phones and inboxes, some of those families never hear back.\n\nTreat admissions as a pipeline, not a pile of forms: every application recorded, every follow-up visible, every enrolment connected to the student record that follows.\n\nSee the Admission Life Cycle: {link}",
+    "link": "/modules?category=Admissions",
+    "hashtags": ["#Admissions2027", "#SchoolAdmissions", "#SchoolManagement", "#EdTech", "#Pakistan"],
+    "visual": { "template": "statement", "eyebrow": "Admissions season", "headline": "A pipeline,", "accent": "not a pile of forms.", "sub": "Every enquiry recorded. Every follow-up visible." }
+  },
+  {
+    "id": "w3-admissions",
+    "week": 3, "day": "tue", "theme": "Admissions season", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "From the first enquiry to the first day of school.\n\nThe Eldermin Admission Life Cycle keeps each application connected as a prospective student becomes a learner: application records, an admission workflow your team can follow, and enrolment that flows straight into the student profile.\n\nNo re-typing. No lost forms.\n\nExplore admissions: {link}",
+    "link": "/modules?category=Admissions",
+    "hashtags": ["#SchoolAdmissions", "#Admissions2027", "#EdTech", "#SchoolERP"],
+    "visual": { "template": "screenshot", "eyebrow": "Admission Life Cycle", "headline": "From first enquiry", "accent": "to first day.", "image": "screenshots/admissions/admission-lifecycle.png" }
+  },
+  {
+    "id": "w3-student360",
+    "week": 3, "day": "thu", "theme": "Admissions season", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "One record for every student's journey.\n\nAdmission details, fees, academic progress, behaviour, family and sibling connections: in Eldermin they all live on one student profile.\n\nWhen a parent calls, the answer is on one screen. When a teacher needs context, it's already there.\n\nSee the Student Profile: {link}",
+    "link": "/modules?category=Students",
+    "hashtags": ["#StudentSuccess", "#SchoolManagement", "#EdTech", "#SchoolERP"],
+    "visual": { "template": "screenshot", "eyebrow": "Student Profile", "headline": "One record.", "accent": "Every student's journey.", "image": "screenshots/students/student-360.png" }
+  },
+  {
+    "id": "w3-datacheck",
+    "week": 3, "day": "sat", "theme": "Admissions season", "pillar": "insight",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Before the new academic year: a five-point data checklist for your school office.\n\n1. Review student names and admission numbers.\n2. Confirm classes and sections.\n3. Check guardian details and sibling links.\n4. Agree the academic year and campus structure.\n5. Confirm staff roles and who can see what.\n\nClean records make every system, including ours, work better. Save this for your team.\n\nMore practical guides: {link}",
+    "link": "/resources",
+    "hashtags": ["#SchoolAdmin", "#NewAcademicYear", "#SchoolManagement", "#Education"],
+    "visual": { "template": "checklist", "eyebrow": "Save for your school office", "headline": "New academic year data checklist", "items": ["Student names & admission numbers", "Classes and sections", "Guardian details & sibling links", "Academic year & campus structure", "Staff roles & access"] }
+  },
+
+  {
+    "id": "w4-fees",
+    "week": 4, "day": "mon", "theme": "Finance", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Know what is paid. See what is due.\n\nEldermin's Financial Module keeps fee invoicing, collection and outstanding balances together, with reports grouped by class and section and the subtotals your principal actually asks for.\n\nSummary or detailed. On screen or as a designed PDF.\n\nSee the Financial Module: {link}",
+    "link": "/modules?category=Finance",
+    "hashtags": ["#SchoolFinance", "#FeeManagement", "#SchoolERP", "#EdTech"],
+    "visual": { "template": "screenshot", "eyebrow": "For finance teams", "headline": "Know what is paid.", "accent": "See what is due.", "image": "screenshots/finance/finance-dashboard.png" }
+  },
+  {
+    "id": "w4-defaulters",
+    "week": 4, "day": "tue", "theme": "Finance", "pillar": "insight",
+    "platforms": ["linkedin", "facebook", "whatsapp"],
+    "copy": "It's the 10th of the month. The principal asks: \"Which classes have the most outstanding fees?\"\n\nIn many schools that question means an evening with a spreadsheet.\n\nWhen invoicing, collection and family records live together, the class-wise outstanding report is already waiting, siblings and guardians linked, subtotals included.\n\nGive your accounts team their evenings back: {link}",
+    "link": "/modules?category=Finance",
+    "hashtags": ["#SchoolFinance", "#FeeCollection", "#SchoolAdmin", "#EdTech"],
+    "visual": { "template": "statement", "eyebrow": "For accounts teams", "headline": "Class-wise fee reports,", "accent": "without the late nights.", "sub": "Collections, outstanding balances and family records together" }
+  },
+  {
+    "id": "w4-procurement",
+    "week": 4, "day": "thu", "theme": "Finance", "pillar": "product",
+    "platforms": ["linkedin", "facebook"],
+    "copy": "Who approved that purchase? Has it arrived?\n\nEldermin's Procurement & Purchase module follows every purchase from request to purchase order to goods received note. Campus Operations keeps buildings, rooms, visitors and utilities organised alongside it.\n\nThe operations behind learning, finally visible.\n\nExplore Finance & Operations: {link}",
+    "link": "/modules?category=Finance",
+    "hashtags": ["#SchoolOperations", "#Procurement", "#SchoolManagement", "#EdTech"],
+    "visual": { "template": "screenshot", "eyebrow": "Procurement & Purchase", "headline": "From request", "accent": "to goods received.", "image": "screenshots/finance/procurement-inventory.png" }
+  },
+  {
+    "id": "w4-hr",
+    "week": 4, "day": "sat", "theme": "Finance", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "A school is its people.\n\nEldermin's Human Resource module keeps staff profiles, leave and payroll in one place, connected to teaching assignments and timetables so changes ripple through automatically.\n\nLook after the people who look after your learners: {link}",
+    "link": "/modules?category=People",
+    "hashtags": ["#SchoolHR", "#Teachers", "#SchoolManagement", "#EdTech"],
+    "visual": { "template": "screenshot", "eyebrow": "Human Resource", "headline": "The people", "accent": "behind your school.", "image": "screenshots/people/hr-dashboard.png" }
+  },
+
+  {
+    "id": "w5-teacherapp",
+    "week": 5, "day": "mon", "theme": "Teachers", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Keep your teaching day together, in your pocket.\n\nThe Eldermin Teacher app brings a teacher's day into one place: timetable, attendance, homework, lesson plans, syllabus, assessments and marks, behaviour, parent meetings, substitutions, leave and messages.\n\nLess paperwork between lessons. More attention for students.\n\nSee the teacher experience: {link}",
+    "link": "/product",
+    "hashtags": ["#Teachers", "#TeacherLife", "#EdTech", "#MobileApp", "#Classroom"],
+    "visual": { "template": "phone", "eyebrow": "Eldermin Teacher app", "headline": "Your teaching day,", "accent": "together.", "sub": "Timetable · Attendance · Homework · Lesson plans · Marks", "image": "assets/teacher-home.jpg" }
+  },
+  {
+    "id": "w5-timetable",
+    "week": 5, "day": "tue", "theme": "Teachers", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Building the timetable shouldn't take the whole holiday.\n\nEldermin Timetable Intelligence brings the teaching week together with conflict-aware scheduling, so a teacher is never booked into two rooms at once, and prayer-time scheduling for schools that plan the day around Salah.\n\nPlan the week with confidence: {link}",
+    "link": "/modules?category=Academics",
+    "hashtags": ["#Timetable", "#SchoolAdmin", "#Teachers", "#EdTech"],
+    "visual": { "template": "screenshot", "eyebrow": "Timetable Intelligence", "headline": "Timetables", "accent": "without the clashes.", "image": "screenshots/academics/timetable-planner.png" }
+  },
+  {
+    "id": "w5-syllabus",
+    "week": 5, "day": "thu", "theme": "Teachers", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Know what has been taught, and where attention is needed.\n\nWith Curriculum Intelligence and Syllabus Coverage, coordinators map student learning outcomes to a structured progression, and teachers track coverage lesson by lesson.\n\nNo more surprises in exam week.\n\nExplore Academics: {link}",
+    "link": "/modules?category=Academics",
+    "hashtags": ["#Curriculum", "#Teachers", "#AcademicExcellence", "#EdTech"],
+    "visual": { "template": "screenshot", "eyebrow": "Syllabus Coverage", "headline": "No more surprises", "accent": "in exam week.", "image": "screenshots/academics/curriculum-overview.png" }
+  },
+  {
+    "id": "w5-appreciation",
+    "week": 5, "day": "sat", "theme": "Teachers", "pillar": "brand",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Behind every good lesson is a teacher who planned it after the school day ended.\n\nTo every teacher marking copies late at night, filling registers and still showing up with patience: thank you.\n\nWe built Eldermin so more of your time goes to students, and less to paperwork.\n\nTag a teacher who deserves to hear this today.\n\n{link}",
+    "link": "/product",
+    "hashtags": ["#ThankATeacher", "#Teachers", "#TeacherAppreciation", "#Education"],
+    "visual": { "template": "statement", "eyebrow": "To every teacher", "headline": "Thank you.", "accent": "We see the work.", "sub": "Behind every good lesson is a teacher who planned it after hours" }
+  },
+
+  {
+    "id": "w6-wholechild",
+    "week": 6, "day": "mon", "theme": "Whole child", "pillar": "values",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Great schools develop character as well as knowledge.\n\nYet most school systems only record marks.\n\nEldermin connects behaviour and personal development to the same student record as academic progress, so teachers and families see the whole child, not just the report card.\n\nExplore student development: {link}",
+    "link": "/modules?category=Students",
+    "hashtags": ["#WholeChild", "#CharacterEducation", "#Education", "#EdTech"],
+    "visual": { "template": "statement", "eyebrow": "More than academic records", "headline": "A complete picture.", "accent": "Of every learner.", "sub": "Learning, character and school life, together" }
+  },
+  {
+    "id": "w6-tarbiyah",
+    "week": 6, "day": "tue", "theme": "Whole child", "pillar": "values",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Tarbiyah deserves more than a line in a diary.\n\nFor Islamic schools, Eldermin's Behaviour & Tarbiyah module supports the values at the heart of your education: behaviour records, Salah attendance, Hifz and Nazrah progress, and Tarbiyah reporting, all on the same student record as academic results.\n\nParents can follow Qur'an progress and Tarbiyah updates in the Eldermin Parent app.\n\nSee Behaviour & Tarbiyah: {link}",
+    "link": "/modules?category=Students",
+    "hashtags": ["#Tarbiyah", "#IslamicSchool", "#Hifz", "#IslamicEducation", "#Quran"],
+    "visual": { "template": "screenshot", "eyebrow": "Behaviour & Tarbiyah", "headline": "Character,", "accent": "recorded with care.", "image": "screenshots/students/behaviour-tarbiyah.png" }
+  },
+  {
+    "id": "w6-observations",
+    "week": 6, "day": "thu", "theme": "Whole child", "pillar": "insight",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Recording character with care: four principles for teachers.\n\n1. Describe what you observed, not what you assume about intention.\n2. Use records to support growth, never to label a child.\n3. Link values to everyday habits and responsibilities.\n4. Agree who needs access to sensitive observations.\n\nRead the full guide: {link}",
+    "link": "/resources",
+    "hashtags": ["#CharacterEducation", "#Teachers", "#Tarbiyah", "#Education"],
+    "visual": { "template": "checklist", "eyebrow": "A guide for teachers", "headline": "Recording character with care", "items": ["Describe what you observed", "Support growth, never label", "Link values to everyday habits", "Protect sensitive observations"] }
+  },
+  {
+    "id": "w6-reportcards",
+    "week": 6, "day": "sat", "theme": "Whole child", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "A report card should tell the whole story.\n\nEldermin Assessment turns marks into a clearer picture of learning: grades and results, teacher remarks and report cards, sitting alongside each student's development record.\n\nResults that families can understand, and teachers can act on: {link}",
+    "link": "/modules?category=Students",
+    "hashtags": ["#Assessment", "#ReportCards", "#Teachers", "#EdTech"],
+    "visual": { "template": "screenshot", "eyebrow": "Assessment", "headline": "Report cards that tell", "accent": "the whole story.", "image": "screenshots/students/assessment-module.png" }
+  },
+
+  {
+    "id": "w7-families",
+    "week": 7, "day": "mon", "theme": "Parents", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Keep families part of the journey.\n\nThe Eldermin Parent app gives families a clear, mobile view of school life: attendance, homework and diary, timetable and date sheets, results and report cards, fee dues, circulars and messages.\n\nFewer calls to the school office. Stronger school-home partnership.\n\nLearn more: {link}",
+    "link": "/product",
+    "hashtags": ["#Parents", "#ParentEngagement", "#SchoolCommunication", "#EdTech"],
+    "visual": { "template": "statement", "eyebrow": "Eldermin Parent app", "headline": "Keep families", "accent": "part of the journey.", "sub": "Attendance · Homework · Results · Fees · Messages" }
+  },
+  {
+    "id": "w7-questions",
+    "week": 7, "day": "tue", "theme": "Parents", "pillar": "insight",
+    "platforms": ["facebook", "instagram", "whatsapp"],
+    "copy": "\"Did my child reach school today?\"\n\"What is the homework?\"\n\"When is the PTM?\"\n\"Is this month's fee paid?\"\n\nEvery school office answers these questions, again and again.\n\nWith the Eldermin Parent app, families see the answers themselves, and your staff get their time back.\n\n{link}",
+    "link": "/product",
+    "hashtags": ["#Parents", "#SchoolLife", "#ParentEngagement", "#Pakistan"],
+    "visual": { "template": "checklist", "eyebrow": "Questions parents ask every day", "headline": "Answered before they call", "items": ["Did my child reach school today?", "What is the homework?", "When is the PTM?", "Is this month's fee paid?"] }
+  },
+  {
+    "id": "w7-ptm",
+    "week": 7, "day": "thu", "theme": "Parents", "pillar": "product",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Better parent-teacher conversations start before the meeting.\n\nIn Eldermin, teachers schedule parent meetings and send messages from the Teacher app, and families respond from the Parent app. Both sides come prepared, with attendance, homework and progress already in view.\n\nSee how teachers and families connect: {link}",
+    "link": "/product",
+    "hashtags": ["#PTM", "#Parents", "#Teachers", "#SchoolCommunication"],
+    "visual": { "template": "phone", "eyebrow": "Teacher ↔ Parent", "headline": "Better conversations", "accent": "start before the meeting.", "sub": "Parent meetings and messages, built in", "image": "assets/teacher-classes.jpg" }
+  },
+  {
+    "id": "w7-share",
+    "week": 7, "day": "sat", "theme": "Parents", "pillar": "brand",
+    "platforms": ["facebook", "instagram", "whatsapp"],
+    "copy": "Wish your child's school could share updates this easily?\n\nAttendance, homework, results and fee dues in one app, with Tarbiyah and Qur'an progress for schools that track them.\n\nShare this post with your school's principal. A connected school is better for every family.\n\n{link}",
+    "link": "/",
+    "hashtags": ["#Parents", "#Education", "#SchoolLife", "#Pakistan"],
+    "visual": { "template": "statement", "eyebrow": "Parents, share this with your school", "headline": "Every family deserves", "accent": "a connected school.", "sub": "Share with your school's principal" }
+  },
+
+  {
+    "id": "w8-erpquestions",
+    "week": 8, "day": "mon", "theme": "Decision", "pillar": "insight",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Choosing a school ERP this year? Five questions to ask in any demonstration, including ours:\n\n1. Can we follow one student from admission to fees, assessment and behaviour?\n2. Which capabilities are included in the plan you're proposing?\n3. What are the full costs, billing dates and cancellation terms, in writing?\n4. Who can access our data, and how do we export it if we leave?\n5. What does a small, focused pilot look like?\n\nRead the full evaluation guide: {link}",
+    "link": "/resources",
+    "hashtags": ["#SchoolERP", "#SchoolLeadership", "#EdTech", "#Principals"],
+    "visual": { "template": "checklist", "eyebrow": "Evaluation guide", "headline": "5 questions to ask before choosing a school ERP", "items": ["Follow one student end to end", "What's in the proposed plan?", "Full costs and terms, in writing", "Data access and exports", "A focused pilot"] }
+  },
+  {
+    "id": "w8-pricing",
+    "week": 8, "day": "tue", "theme": "Decision", "pillar": "offer",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Transparent plans for schools of every size.\n\nStarter: up to 300 students, 7 core modules and the parent portal. PKR 15,000 per month, billed annually at PKR 180,000.\nGrowth: up to 1,200 students, 14 modules, advanced analytics and AI report insights.\nEnterprise: unlimited students, all 17 modules, a multi-campus dashboard and on-site setup assistance.\n\nCompare plans: {link}",
+    "link": "/pricing",
+    "hashtags": ["#SchoolERP", "#SchoolManagement", "#EdTech", "#Pakistan"],
+    "visual": { "template": "statement", "eyebrow": "Plans & pricing", "headline": "From PKR 15,000", "accent": "per month.", "sub": "Starter plan · PKR 180,000 billed annually" }
+  },
+  {
+    "id": "w8-onboarding",
+    "week": 8, "day": "thu", "theme": "Decision", "pillar": "offer",
+    "platforms": ["linkedin", "facebook", "instagram"],
+    "copy": "Moving to a connected school is a process, and we walk it with you.\n\n01. Tell us about your school: campuses, student numbers, challenges.\n02. Explore the right workflows and agree your plan.\n03. Set up your institution, academic year and role-based access.\n04. Bring your school together with a consistent daily rhythm.\n\nStart with step one, it takes a few minutes: {link}",
+    "link": "/wizard",
+    "hashtags": ["#SchoolERP", "#DigitalTransformation", "#SchoolLeadership", "#EdTech"],
+    "visual": { "template": "checklist", "eyebrow": "Getting started", "headline": "Four steps to a connected school", "items": ["Tell us about your school", "Explore the right workflows", "Set up and invite your team", "Bring your school together"] }
+  },
+  {
+    "id": "w8-demo",
+    "week": 8, "day": "sat", "theme": "Decision", "pillar": "offer",
+    "platforms": ["linkedin", "facebook", "instagram", "whatsapp"],
+    "copy": "Show us your school. We'll show you what's possible.\n\nBook a demonstration and share your role, school size and priorities. Our team will walk you through the workflows that matter to you and answer your questions, with no obligation.\n\nBook your demo: {link}",
+    "link": "/contact?intent=demo",
+    "hashtags": ["#BookADemo", "#SchoolERP", "#SchoolLeadership", "#EdTech", "#Pakistan"],
+    "visual": { "template": "statement", "eyebrow": "Book a demo", "headline": "Show us your school.", "accent": "We'll show you what's possible.", "sub": "eldermin.com" }
+  }
+]

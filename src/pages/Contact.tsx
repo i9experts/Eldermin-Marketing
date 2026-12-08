@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom'
 import { Mail, Phone, MessageCircle, Building2, CheckCircle2, Send } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import { offices } from '../data/team'
+import { attributionLabel } from '../utils/attribution'
 
 const roleOptions = ['Owner / Director', 'Principal / Campus Head', 'Administrator', 'Teacher', 'Finance team', 'Partner / Reseller', 'Other']
 const studentOptions = ['Under 100', '100–300', '301–700', '701–1,200', 'More than 1,200', 'Not applicable']
@@ -57,7 +58,8 @@ export default function Contact() {
       }),
     }).catch(() => {})
 
-    const text = `Assalamu Alaikum, I would like to enquire about Eldermin.\n\nName: ${form.name}\nSchool: ${form.school}\nRole: ${form.role}\nPhone: ${form.phone}\nStudents: ${form.students}\nInterest: ${form.interest}\nPriority: ${form.message || 'To discuss during our conversation'}`
+    const campaign = attributionLabel()
+    const text = `Assalamu Alaikum, I would like to enquire about Eldermin.\n\nName: ${form.name}\nSchool: ${form.school}\nRole: ${form.role}\nPhone: ${form.phone}\nStudents: ${form.students}\nInterest: ${form.interest}\nPriority: ${form.message || 'To discuss during our conversation'}${campaign ? `\nCampaign: ${campaign}` : ''}`
     window.location.href = `https://wa.me/923002517280?text=${encodeURIComponent(text)}`
   }
 

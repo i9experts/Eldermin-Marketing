@@ -1,0 +1,29 @@
+name: Social campaign
+
+on:
+  pull_request:
+    paths: ['campaigns/social/**', 'public/screenshots/**', 'public/assets/**']
+  push:
+    branches: [main]
+    paths: ['campaigns/social/**']
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate posts (ids, links, images, character limits)
+        run: node campaigns/social/scripts/build.mjs --check
+      - name: Install Playwright
+        run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - name: Build schedule, CSV exports, preview and images
+        run: node campaigns/social/scripts/build.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: social-campaign
+          path: campaigns/social/dist
+          retention-days: 30

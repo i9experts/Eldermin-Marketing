@@ -1,0 +1,24 @@
+{
+  "campaign": "eldermin-connected-2027",
+  "name": "Every part of your school. Better connected.",
+  "siteUrl": "https://eldermin.com",
+  "imageBaseUrl": "https://eldermin.com/social",
+  "startDate": "2027-01-04",
+  "timezone": "Asia/Karachi",
+  "utcOffset": "+05:00",
+  "utm": {
+    "medium": "social"
+  },
+  "days": { "mon": 0, "tue": 1, "wed": 2, "thu": 3, "fri": 4, "sat": 5, "sun": 6 },
+  "alwaysHashtags": ["#Eldermin"],
+  "platforms": {
+    "linkedin": { "label": "LinkedIn", "time": "10:00", "maxHashtags": 3, "linkMode": "inline", "maxChars": 3000, "image": "landscape" },
+    "facebook": { "label": "Facebook", "time": "19:30", "maxHashtags": 3, "linkMode": "inline", "maxChars": 5000, "image": "square" },
+    "instagram": { "label": "Instagram", "time": "20:00", "maxHashtags": 12, "linkMode": "bio", "maxChars": 2200, "image": "square" },
+    "whatsapp": { "label": "WhatsApp Channel", "time": "09:00", "maxHashtags": 0, "linkMode": "inline", "maxChars": 1000, "image": "square" }
+  },
+  "imageSizes": {
+    "square": { "width": 1080, "height": 1080 },
+    "landscape": { "width": 1200, "height": 628 }
+  }
+}
