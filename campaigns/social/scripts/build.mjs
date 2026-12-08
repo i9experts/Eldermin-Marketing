@@ -174,16 +174,26 @@ async function renderImages() {
   await preloadIcons(todo.map(p => p.poster))
   const browser = await chromium.launch()
   const layoutIssues = []
+  // One render per image size a platform uses (config.imageSizes): the layout is always 1080 wide, and `output` sets the
+  // exported pixel size (e.g. Facebook's 2048x2560) by rendering at a higher device scale, not by resampling.
+  const kinds = [...new Set(posts.flatMap(p => p.platforms.map(pl => config.platforms[pl].image)))]
   for (const p of todo) {
-    const page = await browser.newPage({ viewport: { width: PW, height: PH }, deviceScaleFactor: 1 })
-    await page.setContent(posterHtml(p), { waitUntil: 'networkidle' }).catch(() => {})
-    const report = await page.evaluate(() => window.__layout)
-    for (const pr of report.problems) layoutIssues.push(`${p.id}: ${pr}`)
-    await page.screenshot({ path: path.join(imgDir, `${p.id}-portrait.jpg`), type: 'jpeg', quality: 92 })
-    await page.close()
+    const used = new Set(p.platforms.map(pl => config.platforms[pl].image))
+    let checked = false
+    for (const kind of kinds.filter(k => used.has(k))) {
+      const size = config.imageSizes[kind]
+      const scale = size.output ? size.output[0] / PW : 1
+      const page = await browser.newPage({ viewport: { width: PW, height: PH }, deviceScaleFactor: scale })
+      await page.setContent(posterHtml(p), { waitUntil: 'networkidle' }).catch(() => {})
+      const report = await page.evaluate(() => window.__layout)
+      if (!checked) for (const pr of report.problems) layoutIssues.push(`${p.id}: ${pr}`)
+      checked = true
+      await page.screenshot({ path: path.join(imgDir, `${p.id}-${kind}.jpg`), type: 'jpeg', quality: 92 })
+      await page.close()
+    }
   }
   await browser.close()
-  console.log(`Rendered ${todo.length} posters (${PW}x${PH}) → ${path.relative(process.cwd(), imgDir)}`)
+  console.log(`Rendered ${todo.length} posters (${kinds.map(k => (config.imageSizes[k].output || [PW, PH]).join('x') + ' ' + k).join(', ')}) → ${path.relative(process.cwd(), imgDir)}`)
   if (layoutIssues.length) {
     for (const i of layoutIssues) console.error(`layout: ${i}`)
     console.error(`${layoutIssues.length} layout problem(s): fix the poster specs above.`)
@@ -193,7 +203,7 @@ async function renderImages() {
     const pub = path.join(publicDir, 'social')
     fs.rmSync(pub, { recursive: true, force: true })
     fs.mkdirSync(pub, { recursive: true })
-    for (const f of fs.readdirSync(imgDir)) if (f.endsWith('-portrait.jpg')) fs.copyFileSync(path.join(imgDir, f), path.join(pub, f))
+    for (const f of fs.readdirSync(imgDir)) if (f.endsWith('.jpg')) fs.copyFileSync(path.join(imgDir, f), path.join(pub, f))
     console.log(`Copied posters to public/social/ (served at ${config.imageBaseUrl}/ after deploy)`)
   }
 }

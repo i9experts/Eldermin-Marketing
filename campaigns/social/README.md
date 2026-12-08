@@ -36,6 +36,8 @@ Images need Playwright with Chromium (`npm i --no-save playwright && npx playwri
 5. **Renders a branded 1080×1350 poster per post** (the approved bright 4:5 style: Eldermin navy, gold and green, real
    product screens, role icons, no people). One image serves every platform. Layouts, set per post in `poster.layout`:
    `hero`, `laptop`, `phone`, `notifications`, `checklist`, `tiles`, `founder`, `pricing` (engine: `scripts/posters.mjs`).
+   Facebook gets its own export, `<id>-facebook.jpg` at 2048×2560: the 4:5 feed shape Facebook shows uncropped on mobile,
+   at the 2048px width Facebook displays at most, so it is never rescaled (`imageSizes.facebook` in `config.json`).
    Every render is checked automatically: a headline that has to shrink too far, a squeezed visual, overflowing text or
    a footer wider than the post fails the build with the post id.
 6. **Exports** to `dist/`:
@@ -53,7 +55,7 @@ CI (`.github/workflows/social-campaign.yml`) validates and builds on every PR th
 ## Scheduling on Facebook (Meta Graph API)
 
 `scripts/meta-schedule.mjs` queues the Facebook posts on the **Eldermin ERP** Page (id `364214224043147`) as scheduled
-photo posts, uploading the images from `dist/images/` (no deploy needed).
+photo posts, uploading the 2048×2560 `-facebook.jpg` images from `dist/images/` (no deploy needed).
 
 ```bash
 npm run social:build -- --no-images   # or a full build, so dist/ is current

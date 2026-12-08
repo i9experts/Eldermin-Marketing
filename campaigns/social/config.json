@@ -36,7 +36,7 @@
       "maxHashtags": 3,
       "linkMode": "inline",
       "maxChars": 5000,
-      "image": "portrait"
+      "image": "facebook"
     },
     "instagram": {
       "label": "Instagram",
@@ -59,6 +59,15 @@
     "portrait": {
       "width": 1080,
       "height": 1350
+    },
+    "facebook": {
+      "width": 1080,
+      "height": 1350,
+      "output": [
+        2048,
+        2560
+      ],
+      "note": "Facebook feed 4:5 at its 2048px max display width, so Facebook never rescales it"
     }
   }
 }
