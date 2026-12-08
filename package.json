@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "social:check": "node campaigns/social/scripts/build.mjs --check",
     "social:build": "node campaigns/social/scripts/build.mjs",
-    "social:publish-images": "node campaigns/social/scripts/build.mjs --public"
+    "social:publish-images": "node campaigns/social/scripts/build.mjs --public",
+    "social:facebook": "node --no-warnings campaigns/social/scripts/meta-schedule.mjs",
+    "social:facebook:apply": "node --no-warnings campaigns/social/scripts/meta-schedule.mjs --apply"
   },
   "dependencies": {
     "framer-motion": "^12.42.0",

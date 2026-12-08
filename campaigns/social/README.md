@@ -50,6 +50,27 @@ Images need Playwright with Chromium (`npm i --no-save playwright && npx playwri
 CI (`.github/workflows/social-campaign.yml`) validates and builds on every PR that touches the campaign and attaches
 `dist/` as a downloadable artifact.
 
+## Scheduling on Facebook (Meta Graph API)
+
+`scripts/meta-schedule.mjs` queues the Facebook posts on the **Eldermin ERP** Page (id `364214224043147`) as scheduled
+photo posts, uploading the images from `dist/images/` (no deploy needed).
+
+```bash
+npm run social:build -- --no-images   # or a full build, so dist/ is current
+npm run social:facebook               # dry run: lists every post as ready / later / already scheduled
+npm run social:facebook:apply         # schedules the "ready" ones
+```
+
+- Token: `META_TOKEN`, a user token with `pages_manage_posts` and a Page role. In the Claude cloud environment the network
+  proxy adds it, so leave the variable unset there. The Page token is fetched at run time and never printed or saved.
+  Node must use the proxy there: prefix commands with `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`.
+- Meta accepts scheduled times only up to a limited window ahead (`--max-days`, default 30). Run it again each week or
+  two; posts already scheduled are skipped (matched on the `utm_content` id in their text).
+- Check and edit queued posts in Meta Business Suite → Planner. To change a post after it's queued, edit or delete it there
+  and re-run.
+- Instagram: the Page has no linked Instagram business account yet. Once linked, Instagram publishing can be added
+  (the Graph API can't schedule Instagram posts ahead, so it would publish at post time from a scheduled job).
+
 ## Adding or editing a post
 
 Copy an entry in `posts.json`, give it a unique `id`, and keep `{link}` in the copy where the tracked URL goes.
