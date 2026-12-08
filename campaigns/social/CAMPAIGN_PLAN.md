@@ -1,12 +1,12 @@
 # Eldermin social campaign: "Every part of your school. Better connected."
 
-**Campaign key:** `eldermin-connected-2027` · **Window:** Mon 4 Jan – Sat 27 Feb 2027 (8 weeks) · **Timezone:** PKT
+**Campaign key:** `eldermin-connected-2027` · **Window:** Wed 9 Dec 2026 – Mon 1 Feb 2027 (8 weeks; moved forward from 4 Jan on 8 Dec) · **Timezone:** PKT
 
 ## Why this window
 
-Most Pakistani private schools start the academic year in April. January–February is when owners and principals
-plan the new year, run admissions and evaluate systems, so the campaign lands while decisions are being made and
-ends on pricing, onboarding and a demo call to action.
+Most Pakistani private schools start the academic year in April. December–January is when owners and principals
+plan the new year, run admissions and evaluate systems, so the campaign builds awareness before those decisions and
+ends on pricing, onboarding and a demo call to action in late January.
 
 ## Objective and measures
 
@@ -44,17 +44,17 @@ Set numeric targets once the first two weeks give a baseline; there's no history
 
 | Week | Dates | Theme | Main call to action |
 |---|---|---|---|
-| 1 | 4–9 Jan | Launch: connected school, 17 modules, founder | Explore the platform |
-| 2 | 11–16 Jan | School leaders: dashboard, data intelligence, governance | Product page |
-| 3 | 18–23 Jan | Admissions season: admission life cycle, student profile | Admissions module |
-| 4 | 25–30 Jan | Finance: fees, procurement, HR | Finance modules |
-| 5 | 1–6 Feb | Teachers: Teacher app, timetable, syllabus coverage | Product page |
-| 6 | 8–13 Feb | Whole child: Tarbiyah, Hifz, Nazrah, assessment | Student modules |
-| 7 | 15–20 Feb | Parents: Parent app, PTMs, "share with your principal" | Product / home |
-| 8 | 22–27 Feb | Decision: ERP checklist, pricing, onboarding, demo | Book a demo |
+| 1 | 9–14 Dec | Launch: connected school, 17 modules, founder | Explore the platform |
+| 2 | 16–21 Dec | School leaders: dashboard, data intelligence, governance | Product page |
+| 3 | 23–28 Dec | Admissions season: admission life cycle, student profile | Admissions module |
+| 4 | 30 Dec–4 Jan | Finance: fees, procurement, HR | Finance modules |
+| 5 | 6–11 Jan | Teachers: Teacher app, timetable, syllabus coverage | Product page |
+| 6 | 13–18 Jan | Whole child: Tarbiyah, Hifz, Nazrah, assessment | Student modules |
+| 7 | 20–25 Jan | Parents: Parent app, PTMs, "share with your principal" | Product / home |
+| 8 | 27 Jan–1 Feb | Decision: ERP checklist, pricing, onboarding, demo | Book a demo |
 
-Posts go out Mon, Tue, Thu and Sat (no Friday posts). Problem posts come first in the week, with the solution post the next day
-(week 2 leaders, week 4 fees, week 7 parents). Default times (PKT, editable in `config.json`):
+Posts go out Wed, Thu, Sat and Mon (no Friday posts). Problem posts come first in the week, with the solution post the next day
+(week 2 leaders, week 4 fees, week 7 parents: Wed then Thu). Default times (PKT, editable in `config.json`):
 WhatsApp 09:00, LinkedIn 10:00, Facebook 19:30, Instagram 20:00.
 
 ## Content rules followed

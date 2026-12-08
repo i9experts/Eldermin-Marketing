@@ -2,7 +2,7 @@
   {
     "id": "w1-launch",
     "week": 1,
-    "day": "mon",
+    "day": "wed",
     "theme": "Launch",
     "pillar": "brand",
     "platforms": [
@@ -104,7 +104,7 @@
   {
     "id": "w1-modules",
     "week": 1,
-    "day": "tue",
+    "day": "thu",
     "theme": "Launch",
     "pillar": "product",
     "platforms": [
@@ -179,7 +179,7 @@
   {
     "id": "w1-founder",
     "week": 1,
-    "day": "thu",
+    "day": "sat",
     "theme": "Launch",
     "pillar": "people",
     "platforms": [
@@ -233,7 +233,7 @@
   {
     "id": "w1-signs",
     "week": 1,
-    "day": "sat",
+    "day": "mon",
     "theme": "Launch",
     "pillar": "insight",
     "platforms": [
@@ -332,7 +332,7 @@
   {
     "id": "w2-updates",
     "week": 2,
-    "day": "mon",
+    "day": "wed",
     "theme": "School leaders",
     "pillar": "insight",
     "platforms": [
@@ -364,7 +364,7 @@
       "lock": {
         "badge": "17 unread messages",
         "time": "2:47",
-        "date": "Monday, 11 January"
+        "date": "Wednesday, 16 December"
       },
       "notes": [
         {
@@ -407,7 +407,7 @@
   {
     "id": "w2-leaders",
     "week": 2,
-    "day": "tue",
+    "day": "thu",
     "theme": "School leaders",
     "pillar": "product",
     "platforms": [
@@ -500,7 +500,7 @@
   {
     "id": "w2-intelligence",
     "week": 2,
-    "day": "thu",
+    "day": "sat",
     "theme": "School leaders",
     "pillar": "product",
     "platforms": [
@@ -576,7 +576,7 @@
   {
     "id": "w2-governance",
     "week": 2,
-    "day": "sat",
+    "day": "mon",
     "theme": "School leaders",
     "pillar": "product",
     "platforms": [
@@ -650,7 +650,7 @@
   {
     "id": "w3-pipeline",
     "week": 3,
-    "day": "mon",
+    "day": "wed",
     "theme": "Admissions season",
     "pillar": "insight",
     "platforms": [
@@ -749,7 +749,7 @@
   {
     "id": "w3-admissions",
     "week": 3,
-    "day": "tue",
+    "day": "thu",
     "theme": "Admissions season",
     "pillar": "product",
     "platforms": [
@@ -824,7 +824,7 @@
   {
     "id": "w3-student360",
     "week": 3,
-    "day": "thu",
+    "day": "sat",
     "theme": "Admissions season",
     "pillar": "product",
     "platforms": [
@@ -907,7 +907,7 @@
   {
     "id": "w3-datacheck",
     "week": 3,
-    "day": "sat",
+    "day": "mon",
     "theme": "Admissions season",
     "pillar": "insight",
     "platforms": [
@@ -964,7 +964,7 @@
   {
     "id": "w4-defaulters",
     "week": 4,
-    "day": "mon",
+    "day": "wed",
     "theme": "Finance",
     "pillar": "insight",
     "platforms": [
@@ -1060,7 +1060,7 @@
   {
     "id": "w4-fees",
     "week": 4,
-    "day": "tue",
+    "day": "thu",
     "theme": "Finance",
     "pillar": "product",
     "platforms": [
@@ -1136,7 +1136,7 @@
   {
     "id": "w4-procurement",
     "week": 4,
-    "day": "thu",
+    "day": "sat",
     "theme": "Finance",
     "pillar": "product",
     "platforms": [
@@ -1211,7 +1211,7 @@
   {
     "id": "w4-hr",
     "week": 4,
-    "day": "sat",
+    "day": "mon",
     "theme": "Finance",
     "pillar": "product",
     "platforms": [
@@ -1286,7 +1286,7 @@
   {
     "id": "w5-teacherapp",
     "week": 5,
-    "day": "mon",
+    "day": "wed",
     "theme": "Teachers",
     "pillar": "product",
     "platforms": [
@@ -1348,7 +1348,7 @@
   {
     "id": "w5-timetable",
     "week": 5,
-    "day": "tue",
+    "day": "thu",
     "theme": "Teachers",
     "pillar": "product",
     "platforms": [
@@ -1424,7 +1424,7 @@
   {
     "id": "w5-syllabus",
     "week": 5,
-    "day": "thu",
+    "day": "sat",
     "theme": "Teachers",
     "pillar": "product",
     "platforms": [
@@ -1501,7 +1501,7 @@
   {
     "id": "w5-appreciation",
     "week": 5,
-    "day": "sat",
+    "day": "mon",
     "theme": "Teachers",
     "pillar": "brand",
     "platforms": [
@@ -1568,7 +1568,7 @@
   {
     "id": "w6-wholechild",
     "week": 6,
-    "day": "mon",
+    "day": "wed",
     "theme": "Whole child",
     "pillar": "values",
     "platforms": [
@@ -1630,7 +1630,7 @@
   {
     "id": "w6-tarbiyah",
     "week": 6,
-    "day": "tue",
+    "day": "thu",
     "theme": "Whole child",
     "pillar": "values",
     "platforms": [
@@ -1724,7 +1724,7 @@
   {
     "id": "w6-observations",
     "week": 6,
-    "day": "thu",
+    "day": "sat",
     "theme": "Whole child",
     "pillar": "insight",
     "platforms": [
@@ -1776,7 +1776,7 @@
   {
     "id": "w6-reportcards",
     "week": 6,
-    "day": "sat",
+    "day": "mon",
     "theme": "Whole child",
     "pillar": "product",
     "platforms": [
@@ -1852,7 +1852,7 @@
   {
     "id": "w7-questions",
     "week": 7,
-    "day": "mon",
+    "day": "wed",
     "theme": "Parents",
     "pillar": "insight",
     "platforms": [
@@ -1926,7 +1926,7 @@
   {
     "id": "w7-families",
     "week": 7,
-    "day": "tue",
+    "day": "thu",
     "theme": "Parents",
     "pillar": "product",
     "platforms": [
@@ -2026,7 +2026,7 @@
   {
     "id": "w7-ptm",
     "week": 7,
-    "day": "thu",
+    "day": "sat",
     "theme": "Parents",
     "pillar": "product",
     "platforms": [
@@ -2082,7 +2082,7 @@
   {
     "id": "w7-share",
     "week": 7,
-    "day": "sat",
+    "day": "mon",
     "theme": "Parents",
     "pillar": "brand",
     "platforms": [
@@ -2148,7 +2148,7 @@
   {
     "id": "w8-erpquestions",
     "week": 8,
-    "day": "mon",
+    "day": "wed",
     "theme": "Decision",
     "pillar": "insight",
     "platforms": [
@@ -2205,7 +2205,7 @@
   {
     "id": "w8-pricing",
     "week": 8,
-    "day": "tue",
+    "day": "thu",
     "theme": "Decision",
     "pillar": "offer",
     "platforms": [
@@ -2280,7 +2280,7 @@
   {
     "id": "w8-onboarding",
     "week": 8,
-    "day": "thu",
+    "day": "sat",
     "theme": "Decision",
     "pillar": "offer",
     "platforms": [
@@ -2333,7 +2333,7 @@
   {
     "id": "w8-demo",
     "week": 8,
-    "day": "sat",
+    "day": "mon",
     "theme": "Decision",
     "pillar": "offer",
     "platforms": [

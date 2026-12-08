@@ -3,20 +3,20 @@
   "name": "Every part of your school. Better connected.",
   "siteUrl": "https://eldermin.com",
   "imageBaseUrl": "https://eldermin.com/social",
-  "startDate": "2027-01-04",
+  "startDate": "2026-12-09",
   "timezone": "Asia/Karachi",
   "utcOffset": "+05:00",
   "utm": {
     "medium": "social"
   },
   "days": {
-    "mon": 0,
-    "tue": 1,
-    "wed": 2,
-    "thu": 3,
-    "fri": 4,
-    "sat": 5,
-    "sun": 6
+    "wed": 0,
+    "thu": 1,
+    "fri": 2,
+    "sat": 3,
+    "sun": 4,
+    "mon": 5,
+    "tue": 6
   },
   "alwaysHashtags": [
     "#Eldermin"
