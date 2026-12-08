@@ -327,10 +327,10 @@ function previewHtml() {
     const es = byPost.get(p.id)
     return `<article><img src="images/${p.id}-square.jpg" alt="" loading="lazy">
       <div class="meta"><div class="top"><b>${esc(p.id)}</b><span>${weekday(es[0].date)} ${es[0].date}</span><span class="pill">${esc(p.pillar)}</span></div>
-      ${es.map(e => `<details><summary>${esc(e.platformLabel)} · ${e.time} PKT</summary><pre>${esc(e.text)}</pre><button onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent)">Copy text</button></details>`).join('')}</div></article>`
+      ${es.map(e => `<details><summary>${esc(e.platformLabel)} · ${e.time} PKT</summary><pre>${esc(e.text)}</pre><button onclick="const b=this;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(()=>{b.textContent='Copied'},()=>{b.textContent='Select the text to copy'})">Copy text</button></details>`).join('')}</div></article>`
   }).join('')}</section>`).join('')
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(config.name)} · social calendar</title><style>
+<title>${esc(config.name)} · social calendar</title><meta name="claude:search" content="An 8-week social media content calendar for a school management platform, grouped by week. Each post shows its branded square image, date and pillar, with the ready-to-post text and posting time for LinkedIn, Facebook, Instagram and WhatsApp, and a button to copy each text. A review and approval sheet for a social campaign."><style>
 body{font-family:system-ui,sans-serif;margin:0;background:#f7f9fc;color:#0b2038}
 header{background:#0b2038;color:#fff;padding:28px 32px}header h1{margin:0 0 6px;font-size:24px}header p{margin:0;color:#aacde8}
 main{max-width:1100px;margin:0 auto;padding:16px 24px 60px}h2{margin:36px 0 14px;font-size:18px;color:#122e4e;border-bottom:3px solid #efa728;display:inline-block;padding-bottom:4px}
