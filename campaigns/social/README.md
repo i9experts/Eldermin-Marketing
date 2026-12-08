@@ -66,7 +66,7 @@ npm run social:facebook:apply         # schedules the "ready" ones
 - Token: `META_TOKEN`, a user token with `pages_manage_posts` and a Page role. In the Claude cloud environment the network
   proxy adds it, so leave the variable unset there. The Page token is fetched at run time and never printed or saved.
   Node must use the proxy there: prefix commands with `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt`.
-- Meta accepts scheduled times only up to a limited window ahead (`--max-days`, default 30). Run it again each week or
+- Meta accepts scheduled times only up to a limited window ahead (`--max-days`, default 28: Meta rejected a post 29 days out). Run it again each week or
   two; posts already scheduled are skipped (matched on the `utm_content` id in their text).
 - Check and edit queued posts in Meta Business Suite → Planner. To change a post after it's queued, edit or delete it there
   and re-run.

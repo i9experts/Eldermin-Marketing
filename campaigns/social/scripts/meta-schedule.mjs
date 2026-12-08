@@ -10,7 +10,7 @@
 // Token: META_TOKEN (a user token with pages_manage_posts on the Page). In a Claude cloud session the network proxy
 // supplies it, so no variable is needed there. The Page token is fetched at run time and never printed or stored.
 // Images are uploaded from dist/images/, so they don't need to be deployed first.
-// Meta only accepts a scheduled time between 10 minutes and a limited window ahead (--max-days, default 30). Posts
+// Meta only accepts a scheduled time between 10 minutes and a limited window ahead (--max-days, default 28; Meta rejected a post 29 days out). Posts
 // further out are listed as "later": run the script again closer to the date. Already-scheduled posts are skipped
 // (matched on the utm_content id in their text), so re-running is safe.
 
@@ -30,7 +30,7 @@ const opt = (name, def) => {
 };
 const APPLY = args.includes('--apply');
 const PAGE_ID = opt('page', process.env.META_PAGE_ID || '364214224043147'); // Eldermin ERP
-const MAX_DAYS = Number(opt('max-days', 30));
+const MAX_DAYS = Number(opt('max-days', 28));
 const ONLY = opt('only', '')?.split(',').filter(Boolean) ?? [];
 const DIST = path.resolve(opt('dist', path.join(social, 'dist')));
 
