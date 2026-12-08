@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eldermin post mockups</title>
+<meta name="claude:search" content="Review sheet of six redesigned social media post mockups for a school management platform, in a bright 4:5 feed format. Posts are shown in problem and solution pairs with their draft captions, a brand hero post and a values post. A design review board for a social campaign.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf1,#0b1726);--card:light-dark(#fff,#13243a);--ink:light-dark(#0b2038,#e9eef5);--mute:light-dark(#5b6b7f,#a7b5c6);--line:light-dark(#ece4d4,#22364f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+header{padding:clamp(28px,4vw,56px) max(5vw,16px) 8px;max-width:1240px;margin:0 auto}
+h1{font:800 clamp(30px,4.4vw,46px)/1.08 Manrope,sans-serif;margin:0 0 12px;text-wrap:balance;letter-spacing:-.02em}
+header p{color:var(--mute);max-width:68ch;margin:0}
+.keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.keys span{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:14px}
+main{max-width:1240px;margin:0 auto;padding:8px max(5vw,16px) 64px}
+h2{font:800 24px/1.2 Manrope,sans-serif;margin:44px 0 6px}
+.why{color:var(--mute);margin:0 0 18px;max-width:72ch}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+article img{display:block;width:100%;aspect-ratio:4/5;background:#eee}
+.meta{padding:16px 18px 18px}
+.meta b{font:700 13px/1 'DM Sans';color:#b4771e;letter-spacing:.02em}
+.meta h3{font:800 19px/1.25 Manrope,sans-serif;margin:6px 0 10px}
+pre{white-space:pre-wrap;font:15px/1.5 'DM Sans',sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+button{font:600 14px 'DM Sans';border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+button:focus-visible{outline:3px solid #efa728;outline-offset:2px}
+footer{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 56px;color:var(--mute);font-size:14px}
+</style></head><body>
+<header><h1>Redesigned post mockups for review</h1>
+<p>Six 1080×1350 posts in Eldermin's own colours, bright and detailed, with no people in the artwork. Product screens are real Eldermin screenshots. Floating numbers are sample data and labelled as such. Every feature named is one Eldermin has today.</p>
+<div class="keys"><span>4:5 feed format for Facebook and Instagram</span><span>Problem → solution pairs</span><span>No photos of people</span><span>Brand navy, gold and green</span></div></header>
+<main id="m"></main>
+<footer>Reply with changes per post (for example “P3: change the strip text”). Once approved, all 32 campaign posts move to this style.</footer>
+<script>
+{
+const groups=[
+ {h:'Pair 1 · School leaders',why:'Post the problem on Monday and the answer on Tuesday. The problem post earns the comments; the solution post earns the clicks.',posts:[
+  ['p1','Problem','Principal, still chasing updates from every team?',"Attendance from teachers. The fee report from accounts. The admissions list from the front office. Staff records from HR.\n\nBy the time every update arrives, the day is gone.\n\nSound familiar? Tell us in the comments which update you chase most. 👇\n\n#Eldermin #SchoolLeadership #Principals"],
+  ['p2','Solution','Every update. One screen.',"There's a better way.\n\nWith Eldermin, attendance, fees, admissions and staff records are kept current by the people doing the work, and leadership sees them together on one dashboard.\n\nBook a free demo: eldermin.com\n\n#Eldermin #SchoolManagement #EdTech"]]},
+ {h:'Pair 2 · Finance',why:'Fee follow-ups are the most familiar pain for Pakistani school offices, which makes this pair our strongest lead generator.',posts:[
+  ['p3','Problem','The fee follow-ups never end!',"It's the 10th of the month again.\n\nReminders. Calls. \"Is my fee paid?\" The defaulters list, prepared by hand.\n\nHow many hours does your accounts team spend on fee follow-ups every month?\n\n#Eldermin #SchoolFinance #FeeCollection"],
+  ['p4','Solution','Make every fee day easier.',"Eldermin's Financial Module keeps invoicing, collection and family records together: class and section subtotals, outstanding balance reports, linked siblings and designed PDF reports. Parents can see their dues in the Eldermin Parent app.\n\nBook a free demo: eldermin.com\n\n#Eldermin #SchoolFinance #SchoolERP"]]},
+ {h:'Brand and differentiator',why:'The hero introduces the whole platform. The Tarbiyah post shows what other school ERPs do not offer.',posts:[
+  ['p6','Brand hero','Every part of your school. Better connected.',"Admissions, academics, finance and student development, in one school operating system, on the web and on the phone.\n\nBook a free demo: eldermin.com\n\n#Eldermin #SchoolERP #EdTech #Pakistan"],
+  ['p5','Differentiator','More than marks. The whole child.',"Great schools develop character as well as knowledge.\n\nFor Islamic schools, Eldermin records Tarbiyah, Hifz, Nazrah and Salah on the same student record as academic progress, so teachers and families see the whole child.\n\nExplore Tarbiyah tools: eldermin.com\n\n#Eldermin #Tarbiyah #IslamicSchool #Hifz"]]}]
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+document.getElementById('m').innerHTML=groups.map(g=>`<h2>${esc(g.h)}</h2><p class="why">${esc(g.why)}</p><div class="pair">${g.posts.map(([id,k,t,cap])=>`<article><img src="${id}.png" alt="${esc(t)}" loading="lazy"><div class="meta"><b>${id.toUpperCase()} · ${esc(k)}</b><h3>${esc(t)}</h3><pre>${esc(cap)}</pre><button data-c>Copy caption</button></div></article>`).join('')}</div>`).join('')
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(()=>{b.textContent='Copied'},()=>{b.textContent='Select the caption to copy'})})
+}
+</script></body></html>
