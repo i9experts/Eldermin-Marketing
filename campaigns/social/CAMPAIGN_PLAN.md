@@ -53,11 +53,14 @@ Set numeric targets once the first two weeks give a baseline; there's no history
 | 7 | 15–20 Feb | Parents: Parent app, PTMs, "share with your principal" | Product / home |
 | 8 | 22–27 Feb | Decision: ERP checklist, pricing, onboarding, demo | Book a demo |
 
-Posts go out Mon, Tue, Thu and Sat (no Friday posts). Default times (PKT, editable in `config.json`):
+Posts go out Mon, Tue, Thu and Sat (no Friday posts). Problem posts come first in the week, with the solution post the next day
+(week 2 leaders, week 4 fees, week 7 parents). Default times (PKT, editable in `config.json`):
 WhatsApp 09:00, LinkedIn 10:00, Facebook 19:30, Instagram 20:00.
 
 ## Content rules followed
 
+- Visual style: bright 1080×1350 posters approved on 8 Dec 2026 (see `mockups/`). No people in the artwork; the founder post
+  uses his own portrait. Numbers on floating cards are sample data and every such post says so.
 - Every claim comes from the live site copy or a feature that exists in the Teacher or Parent app. No invented
   customer numbers, testimonials or results. Screens are real product screenshots from `public/screenshots`.
 - Prices match `src/data/pricing.ts`. If pricing changes, update `w8-pricing` before it publishes.

@@ -2,7 +2,7 @@ name: Social campaign
 
 on:
   pull_request:
-    paths: ['campaigns/social/**', 'public/screenshots/**', 'public/assets/**']
+    paths: ['campaigns/social/**', 'public/screenshots/**', 'public/assets/**', '.github/workflows/social-campaign.yml']
   push:
     branches: [main]
     paths: ['campaigns/social/**']
@@ -16,6 +16,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
+      - name: Install dependencies (poster icons come from lucide-react)
+        run: npm ci
       - name: Validate posts (ids, links, images, character limits)
         run: node campaigns/social/scripts/build.mjs --check
       - name: Install Playwright

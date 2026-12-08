@@ -5,9 +5,11 @@ Strategy and calendar: [CAMPAIGN_PLAN.md](CAMPAIGN_PLAN.md).
 
 ```
 campaigns/social/
+  mockups/             the six approved design mockups (reference)
   config.json          campaign key, start date, site URL, per-platform times, hashtag and link rules, image sizes
-  content/posts.json   one entry per post: week, day, platforms, copy, link, hashtags, visual
+  content/posts.json   one entry per post: week, day, platforms, copy, link, hashtags, poster spec
   scripts/build.mjs    the builder
+  scripts/posters.mjs  the poster engine (layouts, styles, layout checks)
   dist/                generated output (git-ignored)
 ```
 
@@ -31,9 +33,11 @@ Images need Playwright with Chromium (`npm i --no-save playwright && npx playwri
 3. **Tracks**: every link gets `utm_source=<platform>&utm_medium=social&utm_campaign=<key>&utm_content=<post id>`.
 4. **Adapts copy per platform**: LinkedIn/Facebook keep inline links and at most 3 hashtags; Instagram says "link in bio"
    and uses up to 12 hashtags; WhatsApp gets no hashtags.
-5. **Renders branded images** (navy/gold, Eldermin logo, real product screenshots): 1080×1080 square for
-   Facebook/Instagram/WhatsApp and 1200×628 landscape for LinkedIn. Templates: `statement`, `screenshot`, `checklist`,
-   `photo`, `phone`.
+5. **Renders a branded 1080×1350 poster per post** (the approved bright 4:5 style: Eldermin navy, gold and green, real
+   product screens, role icons, no people). One image serves every platform. Layouts, set per post in `poster.layout`:
+   `hero`, `laptop`, `phone`, `notifications`, `checklist`, `tiles`, `founder`, `pricing` (engine: `scripts/posters.mjs`).
+   Every render is checked automatically: a headline that has to shrink too far, a squeezed visual, overflowing text or
+   a footer wider than the post fails the build with the post id.
 6. **Exports** to `dist/`:
    - `preview.html`: week-by-week review page with images and copy-to-clipboard for each platform (use it for approval)
    - `schedule.csv`: the master calendar (open in Excel or Google Sheets; has a Status column)
@@ -49,7 +53,7 @@ CI (`.github/workflows/social-campaign.yml`) validates and builds on every PR th
 ## Adding or editing a post
 
 Copy an entry in `posts.json`, give it a unique `id`, and keep `{link}` in the copy where the tracked URL goes.
-Use only `public/` image paths for `visual.image`. Run `npm run social:check`.
+Give it a `poster` spec (copy one with the same layout; `*text*` in `headline` is the highlighted phrase, `\n` a line break). Images must be in `public/`. Icons are [Lucide](https://lucide.dev/icons) names. Run `npm run social:check`.
 
 ## Lead attribution on the site
 
