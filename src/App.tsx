@@ -14,6 +14,8 @@ import ThankYou from './pages/ThankYou'
 import NotFound from './pages/NotFound'
 import ArticlePage from './pages/Article'
 import Seo from './seo/Seo'
+import Landing from './pages/Landing'
+import { landingPages } from './data/landing'
 import { WizardProvider } from './context/WizardContext'
 
 // Keeps old /solutions/:slug bookmarks and links useful after the
@@ -44,6 +46,9 @@ export default function App() {
             <Route path="/resources" element={<Resources />} />
             <Route path="/resources/:slug" element={<ArticlePage />} />
             <Route path="/about" element={<About />} />
+            {landingPages.map((p) => (
+              <Route key={p.path} path={p.path} element={<Landing page={p} />} />
+            ))}
             <Route path="/contact" element={<Contact />} />
             <Route path="/legal" element={<Legal />} />
 
