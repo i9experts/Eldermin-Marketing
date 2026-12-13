@@ -24,7 +24,7 @@ export default function Legal() {
           </section>
           <section>
             <h3 className="text-lg font-semibold text-navy mb-2">2. Subscription Terms</h3>
-            <p className="text-gray-600 leading-relaxed">Subscriptions are billed on a termly or annual basis. Cancellation requests must be submitted at least 30 days before the next billing date.</p>
+            <p className="text-gray-600 leading-relaxed">Subscriptions are billed either per term (three terms a year) or yearly, with the whole year paid upfront. Cancellation requests must be submitted at least 30 days before the next billing date.</p>
           </section>
         </div>
         <div className="mt-10 p-6 bg-mist rounded-xl">
