@@ -85,7 +85,10 @@ export const landingPages: LandingPage[] = [
       {
         h: 'Moving from registers and spreadsheets',
         p: 'Start by sharing how your school keeps records today. The Eldermin team reviews what your setup needs and agrees data preparation, what will be moved across and the timing with you before you go live. We suggest starting with a small group of staff and one or two workflows, checking the first reports, then widening use.',
-        links: [{ to: '/resources/choosing-a-school-erp', label: 'What to ask before choosing a school ERP' }],
+        links: [
+          { to: '/resources/excel-to-school-erp', label: 'Moving from Excel and registers: a checklist' },
+          { to: '/resources/choosing-a-school-erp', label: 'What to ask before choosing a school ERP' },
+        ],
       },
     ],
     faq: [
