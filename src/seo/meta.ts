@@ -1,0 +1,185 @@
+import { articles } from '../data/articles'
+import { plans } from '../data/pricing'
+import { offices } from '../data/team'
+
+/**
+ * Everything search engines and link previews read about each page, in one place. Used twice:
+ * by <Seo/> in the browser (updates <head> on every navigation) and by scripts/prerender.mjs at
+ * build time (writes the same tags into each page's static HTML), so the two can never disagree.
+ */
+export const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://eldermin.com').replace(/\/+$/, '')
+export const OG_IMAGE = `${SITE_URL}/og-image.png`
+
+export interface PageMeta {
+  title: string
+  description: string
+  /** Path the page is canonically served at; omitted for pages that must not be indexed. */
+  path?: string
+  noindex?: boolean
+  jsonLd?: object[]
+}
+
+const SALES_EMAIL = 'sales@eldermin.com'
+const SALES_PHONE = '+92-300-2517280'
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': `${SITE_URL}/#organization`,
+  name: 'Eldermin',
+  url: SITE_URL,
+  logo: `${SITE_URL}/favicon-512.png`,
+  email: SALES_EMAIL,
+  contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', email: SALES_EMAIL, telephone: SALES_PHONE, areaServed: 'PK' }],
+  address: offices
+    .filter((o) => o.lines.some((l) => /Pakistan/.test(l)))
+    .map((o) => ({ '@type': 'PostalAddress', streetAddress: o.lines.join(' ').replace(/,\s*$/, ''), addressLocality: o.city, addressCountry: 'PK' })),
+}
+
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${SITE_URL}/#website`,
+  name: 'Eldermin',
+  url: SITE_URL,
+  publisher: { '@id': `${SITE_URL}/#organization` },
+}
+
+/** Offers come straight from the Pricing page's data, so structured data always matches the visible prices. */
+const pricedPlans = plans.filter((p) => /^\d[\d,]*$/.test(p.annual))
+const software = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Eldermin',
+  applicationCategory: 'BusinessApplication',
+  applicationSubCategory: 'School management software',
+  operatingSystem: 'Web',
+  url: SITE_URL,
+  description:
+    'School management software that connects admissions, fee collection, attendance, academics, assessments, HR and parent communication in one platform.',
+  publisher: { '@id': `${SITE_URL}/#organization` },
+  offers: pricedPlans.map((p) => ({
+    '@type': 'Offer',
+    name: `${p.name} plan`,
+    price: p.annual.replace(/,/g, ''),
+    priceCurrency: 'PKR',
+    description: `${p.tagline}. Billed annually.`,
+    url: `${SITE_URL}/pricing`,
+  })),
+}
+
+const priceSummary = pricedPlans.map((p) => `${p.name} PKR ${p.annual}/year (${p.features[0].toLowerCase()})`).join(', ')
+
+const STATIC: Record<string, PageMeta> = {
+  '/': {
+    title: 'Eldermin — School Management Software for Schools in Pakistan',
+    description:
+      'One school management system for admissions, fee collection, attendance, academics, HR and parent communication. Explore the platform and book a school demo.',
+    path: '/',
+    jsonLd: [organization, website, software],
+  },
+  '/product': {
+    title: 'School ERP Platform: How Eldermin Works | Eldermin',
+    description:
+      'See how Eldermin connects leaders, teachers, accountants and parents with shared records — from admission and fees to lesson planning, assessment and student development.',
+    path: '/product',
+    jsonLd: [software],
+  },
+  '/modules': {
+    title: 'School ERP Modules: Admissions, Fees, HR & Academics | Eldermin',
+    description:
+      'Explore 17 school management modules: admissions, students, fee collection and finance, HR and payroll, academics, assessments, behaviour and analytics. Availability depends on your plan.',
+    path: '/modules',
+  },
+  '/pricing': {
+    title: 'School Management Software Pricing in PKR | Eldermin',
+    description: `Eldermin plans for schools: ${priceSummary}, or Enterprise for school networks. Compare modules, users and support.`,
+    path: '/pricing',
+    jsonLd: [software],
+  },
+  '/resources': {
+    title: 'Guides for School Owners and Principals | Eldermin',
+    description:
+      'Practical guides for choosing a school ERP, preparing your team for a new system and bringing character into the student record.',
+    path: '/resources',
+  },
+  '/about': {
+    title: 'About Eldermin — School Software Born Inside a School',
+    description:
+      'Eldermin was born inside a school, to connect running a school with the responsibility of developing its learners. Meet the team behind it and our offices in Karachi and Faisalabad.',
+    path: '/about',
+    jsonLd: [organization],
+  },
+  '/contact': {
+    title: 'Book a School Management Software Demo | Eldermin',
+    description:
+      'Tell us what you want to improve at your school and arrange a demonstration of Eldermin with our team in Karachi or Faisalabad, by WhatsApp, phone or email.',
+    path: '/contact',
+  },
+  '/legal': {
+    title: 'Privacy Policy | Eldermin',
+    description: 'How Eldermin collects, uses and protects information.',
+    path: '/legal',
+  },
+  '/wizard': {
+    title: 'Get Started with Eldermin',
+    description: 'Tell us about your school to start with Eldermin.',
+    noindex: true,
+  },
+  '/thank-you': {
+    title: 'Thank You | Eldermin',
+    description: 'We have received your details.',
+    noindex: true,
+  },
+}
+
+export const NOT_FOUND_META: PageMeta = {
+  title: 'Page Not Found | Eldermin',
+  description: "That page doesn't exist, or the link may be out of date.",
+  noindex: true,
+}
+
+export function articlePath(slug: string) {
+  return `/resources/${slug}`
+}
+
+export function pageMeta(pathname: string): PageMeta {
+  const path = pathname.replace(/\/+$/, '') || '/'
+  if (STATIC[path]) return STATIC[path]
+  const m = path.match(/^\/resources\/([^/]+)$/)
+  const article = m && articles.find((a) => a.slug === m[1])
+  if (article) {
+    return {
+      title: `${article.title} | Eldermin`,
+      description: article.desc,
+      path: articlePath(article.slug),
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: article.title,
+          description: article.desc,
+          articleSection: article.type,
+          mainEntityOfPage: `${SITE_URL}${articlePath(article.slug)}`,
+          image: OG_IMAGE,
+          author: { '@id': `${SITE_URL}/#organization` },
+          publisher: { '@id': `${SITE_URL}/#organization` },
+        },
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Resources', item: `${SITE_URL}/resources` },
+            { '@type': 'ListItem', position: 2, name: article.title, item: `${SITE_URL}${articlePath(article.slug)}` },
+          ],
+        },
+      ],
+    }
+  }
+  return NOT_FOUND_META
+}
+
+/** Every page that should be prerendered and listed in the sitemap. */
+export function indexablePaths(): string[] {
+  return [...Object.entries(STATIC).filter(([, m]) => !m.noindex).map(([p]) => p), ...articles.map((a) => articlePath(a.slug))]
+}

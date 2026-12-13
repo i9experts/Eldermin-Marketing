@@ -12,6 +12,8 @@ import Legal from './pages/Legal'
 import Wizard from './pages/Wizard'
 import ThankYou from './pages/ThankYou'
 import NotFound from './pages/NotFound'
+import ArticlePage from './pages/Article'
+import Seo from './seo/Seo'
 import { WizardProvider } from './context/WizardContext'
 
 // Keeps old /solutions/:slug bookmarks and links useful after the
@@ -30,6 +32,7 @@ function SolutionDetailRedirect() {
 export default function App() {
   return (
     <WizardProvider>
+      <Seo />
       <div className="min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-1 pb-16 sm:pb-0">
@@ -39,6 +42,7 @@ export default function App() {
             <Route path="/modules" element={<Modules />} />
             <Route path="/pricing" element={<PricingPage />} />
             <Route path="/resources" element={<Resources />} />
+            <Route path="/resources/:slug" element={<ArticlePage />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/legal" element={<Legal />} />

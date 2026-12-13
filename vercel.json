@@ -1,11 +1,96 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/solutions",
+      "destination": "/modules",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/foundation",
+      "destination": "/modules?category=Foundation",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/people",
+      "destination": "/modules?category=People",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/finance",
+      "destination": "/modules?category=Finance",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/admissions",
+      "destination": "/modules?category=Admissions",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/academics",
+      "destination": "/modules?category=Academics",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/students",
+      "destination": "/modules?category=Students",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/intelligence",
+      "destination": "/modules?category=Intelligence",
+      "permanent": true
+    },
+    {
+      "source": "/solutions/:slug",
+      "destination": "/modules",
+      "permanent": true
+    },
+    {
+      "source": "/partners",
+      "destination": "/contact?intent=partner",
+      "permanent": true
+    },
+    {
+      "source": "/signup",
+      "destination": "/wizard",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
-    { "source": "/((?!assets/|screenshots/|favicon.svg).*)", "destination": "/index.html" }
+    {
+      "source": "/wizard",
+      "destination": "/spa.html"
+    },
+    {
+      "source": "/thank-you",
+      "destination": "/spa.html"
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(wizard|thank-you|spa)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
     }
   ]
 }
