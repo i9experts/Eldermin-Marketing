@@ -3,6 +3,8 @@
  * already stated elsewhere on this site — these pages are what a school owner reads before a demo.
  * Not live yet, so never claimed: WhatsApp/SMS fee reminders, online fee payment, bulk data import tools.
  */
+import { plans } from './pricing'
+
 export interface LandingSection {
   h: string
   p?: string
@@ -193,3 +195,11 @@ export const landingPages: LandingPage[] = [
     ],
   },
 ]
+
+/** "Starter PKR 180,000 a year (up to 300 students), ..." — straight from the Pricing page data. */
+export function pricingSummary(): string {
+  const priced = plans.filter((p) => /^\d[\d,]*$/.test(p.annual))
+  const named = priced.map((p) => `${p.name} is PKR ${p.annual} a year (${p.features[0].toLowerCase()})`).join('; ')
+  const custom = plans.find((p) => !/^\d/.test(p.annual))
+  return `${named}, billed annually.${custom ? ` ${custom.name} is priced by proposal for school networks.` : ''} Compare what each plan includes on the pricing page.`
+}

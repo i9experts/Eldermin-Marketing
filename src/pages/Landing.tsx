@@ -2,16 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import CtaBand from '../components/CtaBand'
-import { plans } from '../data/pricing'
-import type { LandingPage } from '../data/landing'
-
-/** "Starter PKR 180,000 a year (up to 300 students), ..." — straight from the Pricing page data. */
-export function pricingSummary(): string {
-  const priced = plans.filter((p) => /^\d[\d,]*$/.test(p.annual))
-  const named = priced.map((p) => `${p.name} is PKR ${p.annual} a year (${p.features[0].toLowerCase()})`).join('; ')
-  const custom = plans.find((p) => !/^\d/.test(p.annual))
-  return `${named}, billed annually.${custom ? ` ${custom.name} is priced by proposal for school networks.` : ''} Compare what each plan includes on the pricing page.`
-}
+import { pricingSummary, type LandingPage } from '../data/landing'
 
 /** A search landing page (data in src/data/landing.ts): hero, sections, FAQ, a short Urdu summary and a demo CTA. */
 export default function Landing({ page }: { page: LandingPage }) {
