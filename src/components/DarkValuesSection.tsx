@@ -6,8 +6,8 @@ const tiles = [
   { icon: 'people', title: 'One connected student profile', desc: 'Learning, character and school life, together.', span: true },
   { icon: 'book', title: 'Academic progress', desc: 'Assessments and report cards' },
   { icon: 'heart', title: 'Behaviour & Tarbiyah', desc: 'Character development records' },
-  { icon: 'check', title: 'Hifz & Nazrah', desc: "Qur'an learning progress" },
-  { icon: 'clock', title: 'Salah & school life', desc: 'Prayer attendance and scheduling' },
+  { icon: 'check', title: 'Qaida & Nazrah', desc: "Qur'an reading progress" },
+  { icon: 'clock', title: 'Prayer times', desc: 'Prayer periods in the school day' },
 ]
 
 export default function DarkValuesSection() {
@@ -23,7 +23,7 @@ export default function DarkValuesSection() {
             Great schools develop character as well as knowledge. Eldermin connects behaviour and personal development to the same student record as academic progress.
           </p>
           <p className="text-white/60 leading-relaxed mb-8">
-            For Islamic schools, dedicated Tarbiyah, Hifz and Nazrah tools support the values at the heart of your education.
+            For Islamic schools, dedicated Tarbiyah, Qaida and Nazrah tools support the values at the heart of your education.
           </p>
           <Link to="/modules?category=Students" className="inline-flex items-center gap-1.5 text-gold font-semibold hover:text-gold-light transition-colors">
             Explore student development <ArrowRight size={15} />

@@ -38,6 +38,15 @@ export default function ArticlePage() {
                     ))}
                   </ul>
                 )}
+                {block.links && (
+                  <div className="flex flex-wrap gap-x-6 gap-y-2 mt-3">
+                    {block.links.map((l) => (
+                      <Link key={l.to} to={l.to} className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy hover:text-gold-dark transition-colors">
+                        {l.label} <ArrowRight size={14} />
+                      </Link>
+                    ))}
+                  </div>
+                )}
               </section>
             ))}
           </div>

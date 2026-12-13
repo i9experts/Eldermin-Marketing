@@ -19,7 +19,7 @@ export default function Pricing() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-xl mx-auto mb-10">
             <h2 className="text-3xl font-display font-bold text-navy-deep mb-3 tracking-tight">Clear plans. A supported start.</h2>
-            <p className="text-muted text-lg">Annual prices, with a monthly equivalent to make comparison easier.</p>
+            <p className="text-muted text-lg">Prices per term, billed three terms a year — or pay for the whole year upfront and save 20%.</p>
           </div>
 
           <div className="flex justify-center">
@@ -45,7 +45,7 @@ export default function Pricing() {
             ))}
           </div>
 
-          <p className="text-xs text-muted mt-6 max-w-2xl">Monthly equivalents are annual totals divided by 12, not monthly payment offers. Ask our team about billing arrangements, cancellation terms and the exact modules included in each plan.</p>
+          <p className="text-xs text-muted mt-6 max-w-2xl">The yearly price is three terms paid together upfront, with 20% off. Ask our team about billing dates, cancellation terms and the exact modules included in each plan.</p>
         </div>
       </section>
 
