@@ -1,28 +1,33 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Check } from 'lucide-react'
-import { plans } from '../data/pricing'
+import { plans, perYear, pkr, TERMS_PER_YEAR } from '../data/pricing'
 
 export default function PricingCards({ showToggle = true }: { showToggle?: boolean }) {
-  const [cycle, setCycle] = useState<'annual' | 'monthly'>('annual')
+  const [cycle, setCycle] = useState<'term' | 'year'>('term')
 
   return (
     <div>
       {showToggle && (
         <div className="inline-flex items-center bg-paper border border-line rounded-lg p-1 mb-10">
-          <button onClick={() => setCycle('annual')} className={`px-5 py-1.5 rounded-md text-sm font-semibold transition-colors ${cycle === 'annual' ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>
-            Annual price
+          <button onClick={() => setCycle('term')} className={`px-5 py-1.5 rounded-md text-sm font-semibold transition-colors ${cycle === 'term' ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>
+            Per term
           </button>
-          <button onClick={() => setCycle('monthly')} className={`px-5 py-1.5 rounded-md text-sm font-semibold transition-colors ${cycle === 'monthly' ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>
-            Monthly equivalent
+          <button onClick={() => setCycle('year')} className={`px-5 py-1.5 rounded-md text-sm font-semibold transition-colors ${cycle === 'year' ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>
+            Per year
           </button>
         </div>
       )}
 
       <div className="grid md:grid-cols-3 gap-6">
         {plans.map(plan => {
-          const custom = plan.annual === 'Custom'
-          const price = custom ? 'Custom' : cycle === 'annual' ? plan.annual : plan.monthly
+          const custom = plan.perTerm === null
+          const price = custom ? 'Custom' : pkr(cycle === 'term' ? plan.perTerm! : perYear(plan)!)
+          const note = custom
+            ? 'A proposal built around your institution'
+            : cycle === 'term'
+              ? `per term · ${TERMS_PER_YEAR} terms a year`
+              : `per year · ${TERMS_PER_YEAR} terms of PKR ${pkr(plan.perTerm!)}`
           return (
             <div key={plan.name} className={`relative rounded-card p-8 border ${plan.featured ? 'border-gold border-2' : 'border-line'}`}>
               {plan.featured && <span className="absolute -top-3 left-8 bg-gold text-navy-deep text-xs font-bold px-3 py-1 rounded-full">For growing schools</span>}
@@ -32,7 +37,7 @@ export default function PricingCards({ showToggle = true }: { showToggle?: boole
                 {!custom && <span className="text-sm text-muted font-medium mb-1.5">PKR</span>}
                 <span className="text-3xl font-display font-bold text-navy-deep">{price}</span>
               </div>
-              <p className="text-muted text-xs mb-6">{custom ? plan.priceNote.annual : plan.priceNote[cycle]}</p>
+              <p className="text-muted text-xs mb-6">{note}</p>
               <ul className="space-y-2.5 mb-8">
                 {plan.features.map(f => <li key={f} className="flex items-start gap-2 text-sm text-ink"><Check size={15} className="text-green shrink-0 mt-0.5" /> {f}</li>)}
               </ul>

@@ -1,32 +1,36 @@
 import { MODULE_COUNT } from './modules'
 
+/** Plans are billed per term, three terms a year. */
+export const TERMS_PER_YEAR = 3
+
 export interface PricingPlan {
   name: string
   tagline: string
-  annual: string
-  monthly: string
-  priceNote: { annual: string; monthly: string }
+  /** Price per term in PKR; null for plans priced by proposal. */
+  perTerm: number | null
   features: string[]
   cta: string
   featured?: boolean
 }
 
+/** "65,000" — fixed grouping, so server-rendered and browser-rendered prices always match. */
+export const pkr = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+/** A year is TERMS_PER_YEAR terms at the per-term price (no discount implied). */
+export const perYear = (p: PricingPlan) => (p.perTerm === null ? null : p.perTerm * TERMS_PER_YEAR)
+
 export const plans: PricingPlan[] = [
   {
-    name: 'Starter', tagline: 'For a focused school team', annual: '180,000', monthly: '15,000',
-    priceNote: { annual: 'per year · annual billing', monthly: 'per month equivalent · PKR 180,000 billed annually' },
+    name: 'Starter', tagline: 'For a focused school team', perTerm: 65000,
     features: ['Up to 300 students', '7 core modules', '2 admin users', 'Parent portal', 'Email support'],
     cta: 'Explore Starter',
   },
   {
-    name: 'Growth', tagline: 'For a growing school', annual: '420,000', monthly: '35,000',
-    priceNote: { annual: 'per year · annual billing', monthly: 'per month equivalent · PKR 420,000 billed annually' },
+    name: 'Growth', tagline: 'For a growing school', perTerm: 155000,
     features: ['Up to 1,200 students', '14 modules', '10 admin users', 'Parent portal', 'Advanced analytics & AI report insights', 'Priority support'],
     cta: 'Explore Growth', featured: true,
   },
   {
-    name: 'Enterprise', tagline: 'For a connected school network', annual: 'Custom', monthly: 'Custom',
-    priceNote: { annual: 'A proposal built around your institution', monthly: 'A proposal built around your institution' },
+    name: 'Enterprise', tagline: 'For a connected school network', perTerm: null,
     features: ['Unlimited students', `All ${MODULE_COUNT} modules`, 'Unlimited admin users', 'Multi-campus dashboard', 'Dedicated support', 'On-site setup assistance'],
     cta: 'Talk to our team',
   },

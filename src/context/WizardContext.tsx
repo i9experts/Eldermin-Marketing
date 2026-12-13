@@ -33,7 +33,7 @@ const defaultData: WizardData = {
   step2: { adminName: '', adminEmail: '', adminPhone: '', role: '' },
   step3: { studentCount: '', staffCount: '', classCount: '', gradeRange: '' },
   step4: { modules: [] },
-  step5: { plan: '', billingCycle: 'annual' },
+  step5: { plan: '', billingCycle: 'termly' },
   step6: { integrations: [] },
   step7: { preferredDate: '', preferredTime: '', trainingMode: '' },
   step8: { termsAccepted: false, dataPolicy: false, signature: '' },

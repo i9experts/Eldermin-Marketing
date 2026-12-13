@@ -1,12 +1,12 @@
 import { useWizard } from '../../context/WizardContext'
 import { Check } from 'lucide-react'
-import { MODULE_COUNT } from '../../data/modules'
-// NOTE: placeholder pricing pending confirmation
-const plans = [
-  { name: 'Starter', price: 'PKR 65,000/term', features: ['Up to 300 students', '7 core modules', 'Email support'] },
-  { name: 'Growth', price: 'PKR 155,000/term', features: ['Up to 1,200 students', '14 modules', 'Priority support'] },
-  { name: 'Enterprise', price: 'Custom pricing', features: ['Unlimited students', `All ${MODULE_COUNT} modules`, 'Dedicated support'] },
-]
+import { plans as pricingPlans, pkr } from '../../data/pricing'
+// Same plans and prices as the Pricing page (src/data/pricing.ts), with a shorter feature list.
+const plans = pricingPlans.map((p) => ({
+  name: p.name,
+  price: p.perTerm === null ? 'Custom pricing' : `PKR ${pkr(p.perTerm)}/term`,
+  features: [p.features[0], p.features[1], p.features[p.features.length - (p.perTerm === null ? 2 : 1)]],
+}))
 export default function WizardStep5() {
   const { data, updateData, nextStep, prevStep } = useWizard()
   const selected = data.step5.plan
@@ -17,7 +17,7 @@ export default function WizardStep5() {
       <p className="text-gray-500 text-sm mb-6">You can upgrade or downgrade at any time</p>
       <div className="space-y-3">
         {plans.map(plan => (
-          <button key={plan.name} onClick={() => updateData('step5', { plan: plan.name })} className={`w-full text-left p-4 rounded-xl border-2 transition-all ${selected === plan.name ? 'border-navy bg-mist' : 'border-gray-200 hover:border-navy/40'}`}>
+          <button key={plan.name} onClick={() => updateData('step5', { plan: plan.name, billingCycle: 'termly' })} className={`w-full text-left p-4 rounded-xl border-2 transition-all ${selected === plan.name ? 'border-navy bg-mist' : 'border-gray-200 hover:border-navy/40'}`}>
             <div className="flex justify-between items-start">
               <div>
                 <div className="font-display font-bold text-navy-deep">{plan.name}</div>

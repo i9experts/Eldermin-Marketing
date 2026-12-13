@@ -4,7 +4,7 @@
  * Not live yet, so never claimed: WhatsApp/SMS fee reminders, online fee payment, bulk data import tools,
  * Salah attendance, a dedicated Hifz memorisation tracker.
  */
-import { plans } from './pricing'
+import { plans, pkr, TERMS_PER_YEAR } from './pricing'
 import { MODULE_COUNT } from './modules'
 
 export interface LandingSection {
@@ -441,10 +441,10 @@ export const landingPages: LandingPage[] = [
   },
 ]
 
-/** "Starter PKR 180,000 a year (up to 300 students), ..." — straight from the Pricing page data. */
+/** "Starter is PKR 65,000 per term (up to 300 students); ..." — straight from the Pricing page data. */
 export function pricingSummary(): string {
-  const priced = plans.filter((p) => /^\d[\d,]*$/.test(p.annual))
-  const named = priced.map((p) => `${p.name} is PKR ${p.annual} a year (${p.features[0].toLowerCase()})`).join('; ')
-  const custom = plans.find((p) => !/^\d/.test(p.annual))
-  return `${named}, billed annually.${custom ? ` ${custom.name} is priced by proposal for school networks.` : ''} Compare what each plan includes on the pricing page.`
+  const priced = plans.filter((p) => p.perTerm !== null)
+  const named = priced.map((p) => `${p.name} is PKR ${pkr(p.perTerm!)} per term (${p.features[0].toLowerCase()})`).join('; ')
+  const custom = plans.find((p) => p.perTerm === null)
+  return `${named}. Plans are billed per term, ${TERMS_PER_YEAR} terms a year.${custom ? ` ${custom.name} is priced by proposal for school networks.` : ''} Compare what each plan includes on the pricing page.`
 }

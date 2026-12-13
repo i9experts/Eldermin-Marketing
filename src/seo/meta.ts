@@ -1,5 +1,5 @@
 import { articles } from '../data/articles'
-import { plans } from '../data/pricing'
+import { plans, pkr, TERMS_PER_YEAR } from '../data/pricing'
 import { offices } from '../data/team'
 import { landingPages } from '../data/landing'
 import { MODULE_COUNT } from '../data/modules'
@@ -48,7 +48,7 @@ const website = {
 }
 
 /** Offers come straight from the Pricing page's data, so structured data always matches the visible prices. */
-const pricedPlans = plans.filter((p) => /^\d[\d,]*$/.test(p.annual))
+const pricedPlans = plans.filter((p): p is typeof p & { perTerm: number } => p.perTerm !== null)
 const software = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
@@ -63,9 +63,10 @@ const software = {
   offers: pricedPlans.map((p) => ({
     '@type': 'Offer',
     name: `${p.name} plan`,
-    price: p.annual.replace(/,/g, ''),
+    price: String(p.perTerm),
     priceCurrency: 'PKR',
-    description: `${p.tagline}. Billed annually.`,
+    priceSpecification: { '@type': 'UnitPriceSpecification', price: String(p.perTerm), priceCurrency: 'PKR', unitText: 'per term' },
+    description: `${p.tagline}. Billed per term, ${TERMS_PER_YEAR} terms a year.`,
     url: `${SITE_URL}/pricing`,
   })),
 }
@@ -81,7 +82,7 @@ function breadcrumb(name: string, path: string) {
   }
 }
 
-const priceSummary = pricedPlans.map((p) => `${p.name} PKR ${p.annual}/year (${p.features[0].toLowerCase()})`).join(', ')
+const priceSummary = pricedPlans.map((p) => `${p.name} PKR ${pkr(p.perTerm)} per term (${p.features[0].toLowerCase()})`).join(', ')
 
 const STATIC: Record<string, PageMeta> = {
   '/': {
@@ -137,7 +138,7 @@ const STATIC: Record<string, PageMeta> = {
   '/school-management-software-pakistan': {
     title: 'School Management Software in Pakistan | Eldermin',
     description: `School management software for schools in Pakistan: admissions, fee challans and collection, attendance, results, HR and a parent portal in one system.${
-      pricedPlans[0] ? ` Plans from PKR ${pricedPlans[0].annual} a year.` : ''
+      pricedPlans[0] ? ` Plans from PKR ${pkr(pricedPlans[0].perTerm)} per term.` : ''
     }`,
     path: '/school-management-software-pakistan',
     jsonLd: [software, breadcrumb('School management software', '/school-management-software-pakistan')],
