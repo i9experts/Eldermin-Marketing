@@ -4,7 +4,7 @@
  * Not live yet, so never claimed: WhatsApp/SMS fee reminders, online fee payment, bulk data import tools,
  * Salah attendance, a dedicated Hifz memorisation tracker.
  */
-import { plans, pkr, TERMS_PER_YEAR } from './pricing'
+import { plans, pkr, perYear, TERMS_PER_YEAR, ANNUAL_DISCOUNT_LABEL } from './pricing'
 import { MODULE_COUNT } from './modules'
 
 export interface LandingSection {
@@ -446,5 +446,6 @@ export function pricingSummary(): string {
   const priced = plans.filter((p) => p.perTerm !== null)
   const named = priced.map((p) => `${p.name} is PKR ${pkr(p.perTerm!)} per term (${p.features[0].toLowerCase()})`).join('; ')
   const custom = plans.find((p) => p.perTerm === null)
-  return `${named}. Plans are billed per term, ${TERMS_PER_YEAR} terms a year.${custom ? ` ${custom.name} is priced by proposal for school networks.` : ''} Compare what each plan includes on the pricing page.`
+  const yearly = priced.map((p) => `PKR ${pkr(perYear(p)!)} for ${p.name}`).join(' and ')
+  return `${named}. Plans are billed per term, ${TERMS_PER_YEAR} terms a year, or pay for the whole year upfront and save ${ANNUAL_DISCOUNT_LABEL} (${yearly}).${custom ? ` ${custom.name} is priced by proposal for school networks.` : ''} Compare what each plan includes on the pricing page.`
 }

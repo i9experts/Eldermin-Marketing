@@ -1,5 +1,5 @@
 import { articles } from '../data/articles'
-import { plans, pkr, TERMS_PER_YEAR } from '../data/pricing'
+import { plans, pkr, perYear, TERMS_PER_YEAR, ANNUAL_DISCOUNT_LABEL } from '../data/pricing'
 import { offices } from '../data/team'
 import { landingPages } from '../data/landing'
 import { MODULE_COUNT } from '../data/modules'
@@ -60,15 +60,26 @@ const software = {
   description:
     'School management software that connects admissions, fee collection, attendance, academics, assessments, HR and parent communication in one platform.',
   publisher: { '@id': `${SITE_URL}/#organization` },
-  offers: pricedPlans.map((p) => ({
-    '@type': 'Offer',
-    name: `${p.name} plan`,
-    price: String(p.perTerm),
-    priceCurrency: 'PKR',
-    priceSpecification: { '@type': 'UnitPriceSpecification', price: String(p.perTerm), priceCurrency: 'PKR', unitText: 'per term' },
-    description: `${p.tagline}. Billed per term, ${TERMS_PER_YEAR} terms a year.`,
-    url: `${SITE_URL}/pricing`,
-  })),
+  offers: pricedPlans.flatMap((p) => [
+    {
+      '@type': 'Offer',
+      name: `${p.name} plan, per term`,
+      price: String(p.perTerm),
+      priceCurrency: 'PKR',
+      priceSpecification: { '@type': 'UnitPriceSpecification', price: String(p.perTerm), priceCurrency: 'PKR', unitText: 'per term' },
+      description: `${p.tagline}. Billed per term, ${TERMS_PER_YEAR} terms a year.`,
+      url: `${SITE_URL}/pricing`,
+    },
+    {
+      '@type': 'Offer',
+      name: `${p.name} plan, per year`,
+      price: String(perYear(p)),
+      priceCurrency: 'PKR',
+      priceSpecification: { '@type': 'UnitPriceSpecification', price: String(perYear(p)), priceCurrency: 'PKR', unitText: 'per year' },
+      description: `${p.tagline}. The whole year paid upfront, ${ANNUAL_DISCOUNT_LABEL} off ${TERMS_PER_YEAR} terms.`,
+      url: `${SITE_URL}/pricing`,
+    },
+  ]),
 }
 
 function breadcrumb(name: string, path: string) {
@@ -107,7 +118,7 @@ const STATIC: Record<string, PageMeta> = {
   },
   '/pricing': {
     title: 'School Management Software Pricing in PKR | Eldermin',
-    description: `Eldermin plans for schools: ${priceSummary}, or Enterprise for school networks. Compare modules, users and support.`,
+    description: `Eldermin plans for schools: ${priceSummary}. Save ${ANNUAL_DISCOUNT_LABEL} by paying for the year upfront. Enterprise for school networks.`,
     path: '/pricing',
     jsonLd: [software],
   },

@@ -15,8 +15,17 @@ export interface PricingPlan {
 
 /** "65,000" — fixed grouping, so server-rendered and browser-rendered prices always match. */
 export const pkr = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
-/** A year is TERMS_PER_YEAR terms at the per-term price (no discount implied). */
-export const perYear = (p: PricingPlan) => (p.perTerm === null ? null : p.perTerm * TERMS_PER_YEAR)
+/** Discount for paying the whole year (all TERMS_PER_YEAR terms) upfront. */
+export const ANNUAL_DISCOUNT = 0.2
+/** "20%" */
+export const ANNUAL_DISCOUNT_LABEL = `${Math.round(ANNUAL_DISCOUNT * 100)}%`
+/** Three terms at the per-term price, before the annual discount. */
+export const yearAtTermPrice = (p: PricingPlan) => (p.perTerm === null ? null : p.perTerm * TERMS_PER_YEAR)
+/** The price for a year paid upfront, with the annual discount applied. */
+export const perYear = (p: PricingPlan) => {
+  const full = yearAtTermPrice(p)
+  return full === null ? null : Math.round(full * (1 - ANNUAL_DISCOUNT))
+}
 
 export const plans: PricingPlan[] = [
   {
