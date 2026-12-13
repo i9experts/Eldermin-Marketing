@@ -5,7 +5,7 @@ import PageHero from '../components/PageHero'
 import CtaBand from '../components/CtaBand'
 import DetailDialog from '../components/DetailDialog'
 import { Icon } from '../components/icons'
-import { categories, modules, type ModuleItem } from '../data/modules'
+import { categories, modules, MODULE_COUNT_WORD, type ModuleItem } from '../data/modules'
 
 const pills = ['All', ...categories]
 
@@ -30,7 +30,7 @@ export default function Modules() {
       <PageHero
         crumb="Module directory"
         eyebrow="Module directory"
-        title={<>One connected platform.<br />Seventeen purposeful modules.</>}
+        title={<>One connected platform.<br />{MODULE_COUNT_WORD} purposeful modules.</>}
         lead="Explore what your school needs today—and the capabilities you can grow into. Module availability depends on your selected plan."
       />
 

@@ -1,10 +1,11 @@
 import { useWizard } from '../../context/WizardContext'
 import { Check } from 'lucide-react'
+import { MODULE_COUNT } from '../../data/modules'
 // NOTE: placeholder pricing pending confirmation
 const plans = [
   { name: 'Starter', price: 'PKR 65,000/term', features: ['Up to 300 students', '7 core modules', 'Email support'] },
   { name: 'Growth', price: 'PKR 155,000/term', features: ['Up to 1,200 students', '14 modules', 'Priority support'] },
-  { name: 'Enterprise', price: 'Custom pricing', features: ['Unlimited students', 'All 17 modules', 'Dedicated support'] },
+  { name: 'Enterprise', price: 'Custom pricing', features: ['Unlimited students', `All ${MODULE_COUNT} modules`, 'Dedicated support'] },
 ]
 export default function WizardStep5() {
   const { data, updateData, nextStep, prevStep } = useWizard()

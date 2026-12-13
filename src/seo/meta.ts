@@ -2,6 +2,7 @@ import { articles } from '../data/articles'
 import { plans } from '../data/pricing'
 import { offices } from '../data/team'
 import { landingPages } from '../data/landing'
+import { MODULE_COUNT } from '../data/modules'
 
 /**
  * Everything search engines and link previews read about each page, in one place. Used twice:
@@ -100,7 +101,7 @@ const STATIC: Record<string, PageMeta> = {
   '/modules': {
     title: 'School ERP Modules: Admissions, Fees, HR & Academics | Eldermin',
     description:
-      'Explore 17 school management modules: admissions, students, fee collection and finance, HR and payroll, academics, assessments, behaviour and analytics. Availability depends on your plan.',
+      `Explore ${MODULE_COUNT} school management modules: admissions, students, fee collection and finance, HR and payroll, academics, assessments, early years, behaviour and analytics. Availability depends on your plan.`,
     path: '/modules',
   },
   '/pricing': {

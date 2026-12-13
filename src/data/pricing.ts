@@ -1,3 +1,5 @@
+import { MODULE_COUNT } from './modules'
+
 export interface PricingPlan {
   name: string
   tagline: string
@@ -25,14 +27,14 @@ export const plans: PricingPlan[] = [
   {
     name: 'Enterprise', tagline: 'For a connected school network', annual: 'Custom', monthly: 'Custom',
     priceNote: { annual: 'A proposal built around your institution', monthly: 'A proposal built around your institution' },
-    features: ['Unlimited students', 'All 17 modules', 'Unlimited admin users', 'Multi-campus dashboard', 'Dedicated support', 'On-site setup assistance'],
+    features: ['Unlimited students', `All ${MODULE_COUNT} modules`, 'Unlimited admin users', 'Multi-campus dashboard', 'Dedicated support', 'On-site setup assistance'],
     cta: 'Talk to our team',
   },
 ]
 
 export const comparisonRows: { feature: string; starter: string | boolean; growth: string | boolean; enterprise: string | boolean }[] = [
   { feature: 'Students', starter: 'Up to 300', growth: 'Up to 1,200', enterprise: 'Unlimited' },
-  { feature: 'Modules', starter: '7 core modules', growth: '14 modules', enterprise: 'All 17 modules' },
+  { feature: 'Modules', starter: '7 core modules', growth: '14 modules', enterprise: `All ${MODULE_COUNT} modules` },
   { feature: 'Admin users', starter: '2', growth: '10', enterprise: 'Unlimited' },
   { feature: 'Parent portal', starter: true, growth: true, enterprise: true },
   { feature: 'AI report insights', starter: false, growth: true, enterprise: true },

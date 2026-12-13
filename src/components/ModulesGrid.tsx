@@ -1,7 +1,9 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { Icon } from './icons'
-import { homeTeaserModules } from '../data/modules'
+import { homeTeaserModules, MODULE_COUNT, categories } from '../data/modules'
+
+const AREA_WORDS: Record<number, string> = { 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten' }
 
 export default function ModulesGrid() {
   return (
@@ -10,7 +12,7 @@ export default function ModulesGrid() {
         <div className="max-w-2xl mb-14">
           <span className="font-mono text-xs text-gold-dark uppercase tracking-widest">A complete operating system</span>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-navy-deep mt-3 mb-3 tracking-tight">Everything you run.<br />Working together.</h2>
-          <p className="text-muted text-lg">Explore 17 modules across seven areas of school life. Choose the plan that fits your institution.</p>
+          <p className="text-muted text-lg">Explore {MODULE_COUNT} modules across {AREA_WORDS[categories.length] ?? categories.length} areas of school life. Choose the plan that fits your institution.</p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
           {homeTeaserModules.map(m => (
@@ -23,7 +25,7 @@ export default function ModulesGrid() {
           ))}
         </div>
         <Link to="/modules" className="inline-flex items-center gap-1.5 text-navy font-semibold hover:text-gold-dark transition-colors">
-          Explore all 17 modules <ArrowRight size={16} />
+          Explore all {MODULE_COUNT} modules <ArrowRight size={16} />
         </Link>
       </div>
     </section>

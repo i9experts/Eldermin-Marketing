@@ -24,6 +24,7 @@ export const modules: ModuleItem[] = [
   { title: 'Library Management', category: 'Academics', icon: 'book', desc: 'Keep your learning resources and borrowing records in order.', capabilities: ['Book catalogue', 'Loans', 'Returns'] },
   { title: 'Student Profile', category: 'Students', icon: 'people', desc: 'Connect admission, fees, academic progress and behaviour in one student record.', capabilities: ['Unified student records', 'Family and sibling connections', 'Student history'] },
   { title: 'Assessment', category: 'Students', icon: 'chart', desc: 'Turn assessment records into a clearer picture of learning.', capabilities: ['Grades and results', 'Report cards', 'Marks and remarks'] },
+  { title: 'Early Years', category: 'Students', icon: 'grid', desc: 'Observe, plan and care for your youngest learners, from playgroup to KG.', capabilities: ['Observations and learning stories', 'Montessori materials and work records', 'Daily care records', 'Weekly plans and the learning environment'] },
   { title: 'Behaviour & Tarbiyah', category: 'Students', icon: 'heart', desc: 'Support character development alongside academic progress.', capabilities: ['Behaviour records', 'Qaida and Nazrah progress', 'Tarbiyah reporting', 'Counselling and support plans'] },
   { title: 'Data Intelligence', category: 'Intelligence', icon: 'spark', desc: 'Explore information across modules to support better school decisions.', capabilities: ['Cross-module analytics', 'AI-assisted report insights', 'Leadership visibility'] },
 ]
@@ -33,3 +34,10 @@ export const homeTeaserModules = [8, 9, 5, 3, 13, 16].map(i => modules[i])
 
 /** Used by the /wizard module-selection step, which predates this redesign and is left as-is. */
 export const allModuleNames = modules.map(m => m.title)
+
+/** How many modules Eldermin has — every "N modules" on the site reads this, so adding a module updates them all. */
+export const MODULE_COUNT = modules.length
+
+const NUMBER_WORDS: Record<number, string> = { 15: 'Fifteen', 16: 'Sixteen', 17: 'Seventeen', 18: 'Eighteen', 19: 'Nineteen', 20: 'Twenty', 21: 'Twenty-one', 22: 'Twenty-two' }
+/** "Eighteen" for headings; falls back to the numeral. */
+export const MODULE_COUNT_WORD = NUMBER_WORDS[MODULE_COUNT] ?? String(MODULE_COUNT)

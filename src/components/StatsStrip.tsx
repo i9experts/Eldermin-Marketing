@@ -1,5 +1,7 @@
+import { MODULE_COUNT } from '../data/modules'
+
 const stats = [
-  { value: '17', label: 'Connected modules' },
+  { value: String(MODULE_COUNT), label: 'Connected modules' },
   { value: 'One record', label: "Each student's school journey" },
   { value: 'Every role', label: 'Access shaped around your team' },
   { value: 'Whole child', label: 'Academics and development' },

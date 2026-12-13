@@ -5,6 +5,7 @@
  * Salah attendance, a dedicated Hifz memorisation tracker.
  */
 import { plans } from './pricing'
+import { MODULE_COUNT } from './modules'
 
 export interface LandingSection {
   h: string
@@ -55,7 +56,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         h: 'Modules for the whole school',
-        p: 'Eldermin has 17 modules. Your plan decides how many you use, and you can start with the ones you need most.',
+        p: `Eldermin has ${MODULE_COUNT} modules. Your plan decides how many you use, and you can start with the ones you need most.`,
         ul: [
           'Admissions: application records, admission workflow and enrolment.',
           'Finance: fee invoicing and collection, class and section subtotals, summary and detailed reports.',
@@ -65,7 +66,7 @@ export const landingPages: LandingPage[] = [
           'Foundation: campuses and academic years, policies and approvals, documents and electronic signatures.',
           'Intelligence: cross-module analytics and AI-assisted report insights.',
         ],
-        links: [{ to: '/modules', label: 'See all 17 modules' }],
+        links: [{ to: '/modules', label: `See all ${MODULE_COUNT} modules` }],
       },
       {
         h: 'Built around how schools in Pakistan work',
