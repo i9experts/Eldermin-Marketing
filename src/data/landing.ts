@@ -78,6 +78,7 @@ export const landingPages: LandingPage[] = [
         links: [
           { to: '/school-fee-management-software', label: 'How fee management works in Eldermin' },
           { to: '/islamic-school-management-software', label: 'Eldermin for Islamic schools' },
+          { to: '/school-management-system-karachi', label: 'For schools in Karachi' },
         ],
       },
       {
@@ -270,6 +271,76 @@ export const landingPages: LandingPage[] = [
     related: [
       { to: '/school-management-software-pakistan', label: 'School management software for Pakistan' },
       { to: '/modules?category=Students', label: 'Student modules' },
+      { to: '/contact?intent=demo', label: 'Book a demo' },
+    ],
+  },
+  {
+    path: '/school-management-system-karachi',
+    crumb: 'Karachi',
+    eyebrow: 'School management system · Karachi',
+    h1: 'School management system for Karachi schools',
+    lead:
+      'Eldermin is run from our head office in Gulberg Town, Karachi, and built for how Karachi schools work: several campuses across the city, Matric and Cambridge streams side by side, and parents who want to see fees and progress on their phones.',
+    sections: [
+      {
+        h: 'A Karachi team, close to your school',
+        p: 'Eldermin grew out of the day-to-day work of an Islamic school, and its founder is a Karachi-based educator who also founded The Deenway School. Our head office is at D-8/5, Shahrah-e-Jahangir, Gulberg Town, Karachi. Talk to the team on WhatsApp, by phone or by email, and arrange a demonstration built around your own school’s workflows.',
+        links: [
+          { to: '/contact?intent=demo', label: 'Book a demo' },
+          { to: '/about', label: 'Meet the team' },
+        ],
+      },
+      {
+        h: 'Several campuses, one view',
+        ul: [
+          'The owner sees every campus together on the Enterprise multi-campus dashboard.',
+          'Campus heads and their staff see only their own campus.',
+          'Fee challans and fee reports can be run for one campus or the whole network.',
+          'Fee structures can be assigned to a whole campus in one go, then adjusted class by class.',
+        ],
+      },
+      {
+        h: 'Matric and Cambridge under one roof',
+        p: 'Many Karachi schools run a Matric stream and a Cambridge stream together, sometimes in the same building. In Eldermin each subject’s syllabus is tagged with its curriculum — Pakistan National Curriculum (SNC), Cambridge O and A Level, or your own — and each curriculum has its own grading scale. Start from a ready-made scale for Cambridge, the Aga Khan University Examination Board or the provincial boards, then adjust it to your school’s policy. Give each assessment its curriculum and its marks are graded on that curriculum’s scale.',
+      },
+      {
+        h: 'Fees, defaulters and parents',
+        p: 'Generate fee challans for the whole network or a single class, record payments with receipts, and follow up defaulters by how long fees have been overdue. Parents see attendance, homework, the class diary, results and dues on their phones through the parent portal.',
+        links: [
+          { to: '/school-fee-management-software', label: 'How fee management works' },
+          { to: '/islamic-school-management-software', label: 'For Islamic schools' },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Do you have an office in Karachi?',
+        a: 'Yes. Eldermin’s head office is at D-8/5, Shahrah-e-Jahangir, Gulberg Town, Karachi. We also have an office in Faisalabad.',
+      },
+      {
+        q: 'Can one system run campuses in different parts of Karachi?',
+        a: 'Yes. The Enterprise plan includes a multi-campus dashboard for the owner, while each campus’s staff work only with their own campus. Share your campus structure and we will show you how it would look.',
+      },
+      {
+        q: 'Does Eldermin support both Matric and Cambridge?',
+        a: 'Yes. Syllabi can be tagged as Pakistan National Curriculum (SNC) or Cambridge O/A Level, among others, and each curriculum gets its own grading scale, with ready-made starting points for Cambridge, AKU-EB and the provincial boards.',
+      },
+      {
+        q: 'How much does it cost?',
+        a: '__PRICING__',
+      },
+    ],
+    urdu: {
+      h: 'اردو میں مختصراً',
+      p: [
+        'ہمارا ہیڈ آفس گلبرگ ٹاؤن، کراچی میں ہے۔ کئی کیمپس ہوں تو مالک سب کو ایک جگہ دیکھے، اور ہر کیمپس کا اسٹاف صرف اپنا کیمپس۔',
+        'میٹرک اور کیمبرج دونوں ایک ہی اسکول میں چلتے ہیں؟ ہر نصاب کا اپنا گریڈنگ اسکیل — کیمبرج، آغا خان بورڈ اور صوبائی بورڈ کے لیے تیار شدہ اسکیل سے شروع کریں۔',
+        'اپنے اسکول کے لیے ڈیمو بُک کریں، یا واٹس ایپ پر بات کر لیں۔',
+      ],
+    },
+    related: [
+      { to: '/school-management-software-pakistan', label: 'School management software for Pakistan' },
+      { to: '/pricing', label: 'Plans and pricing' },
       { to: '/contact?intent=demo', label: 'Book a demo' },
     ],
   },

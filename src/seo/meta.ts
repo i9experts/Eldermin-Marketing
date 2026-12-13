@@ -155,6 +155,13 @@ const STATIC: Record<string, PageMeta> = {
     path: '/islamic-school-management-software',
     jsonLd: [breadcrumb('Islamic school management software', '/islamic-school-management-software')],
   },
+  '/school-management-system-karachi': {
+    title: 'School Management System in Karachi | Eldermin',
+    description:
+      'School management system from a Karachi team in Gulberg Town: multi-campus networks, Matric and Cambridge streams with AKU-EB and board grading scales, fee challans and a parent portal.',
+    path: '/school-management-system-karachi',
+    jsonLd: [breadcrumb('School management system in Karachi', '/school-management-system-karachi')],
+  },
   '/wizard': {
     title: 'Get Started with Eldermin',
     description: 'Tell us about your school to start with Eldermin.',
