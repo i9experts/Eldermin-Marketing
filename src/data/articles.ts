@@ -5,6 +5,8 @@ export interface ArticleBlock {
 }
 
 export interface Article {
+  /** URL segment: /resources/<slug>. Never change a published slug - links and search results point at it. */
+  slug: string
   icon: string
   type: string
   title: string
@@ -14,6 +16,7 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: 'choosing-a-school-erp',
     icon: 'doc', type: 'Evaluation guide',
     title: 'What to ask before choosing a school ERP',
     desc: 'A practical checklist for a more useful software demonstration.',
@@ -31,6 +34,7 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: 'preparing-your-team',
     icon: 'people', type: 'Getting started',
     title: 'Prepare your team for a connected school',
     desc: 'A simple starting plan for records, responsibilities and adoption.',
@@ -48,6 +52,7 @@ export const articles: Article[] = [
     ],
   },
   {
+    slug: 'character-and-the-student-record',
     icon: 'heart', type: 'School leadership',
     title: 'Bring character into the student conversation',
     desc: 'Connect academic records with purposeful development and family partnership.',
