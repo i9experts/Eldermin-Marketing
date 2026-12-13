@@ -135,7 +135,7 @@ export function WizardProvider({ children }: { children: ReactNode }) {
       `ADMINISTRATOR\nName: ${d.step2.adminName}\nEmail: ${d.step2.adminEmail}\nPhone: ${d.step2.adminPhone}\nRole: ${d.step2.role}\n\n` +
       `SCHOOL SIZE\nStudents: ${d.step3.studentCount}\nStaff: ${d.step3.staffCount}\nClasses: ${d.step3.classCount}\nGrade range: ${d.step3.gradeRange}\n\n` +
       `MODULES SELECTED\n${d.step4.modules.join(', ') || 'None selected'}\n\n` +
-      `PLAN\n${d.step5.plan} (${d.step5.billingCycle})\n\n` +
+      `PLAN\n${d.step5.plan} (${d.step5.billingCycle === 'annual' ? 'yearly, paid upfront' : 'per term'})\n\n` +
       `INTEGRATIONS\n${d.step6.integrations.join(', ') || 'None selected'}\n\n` +
       `TRAINING\nDate: ${d.step7.preferredDate}\nTime: ${d.step7.preferredTime}\nMode: ${d.step7.trainingMode}\n\n` +
       `Signed: ${d.step8.signature}`
