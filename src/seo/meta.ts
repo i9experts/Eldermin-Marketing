@@ -1,6 +1,7 @@
 import { articles } from '../data/articles'
 import { plans } from '../data/pricing'
 import { offices } from '../data/team'
+import { landingPages } from '../data/landing'
 
 /**
  * Everything search engines and link previews read about each page, in one place. Used twice:
@@ -68,11 +69,22 @@ const software = {
   })),
 }
 
+function breadcrumb(name: string, path: string) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Eldermin', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name, item: `${SITE_URL}${path}` },
+    ],
+  }
+}
+
 const priceSummary = pricedPlans.map((p) => `${p.name} PKR ${p.annual}/year (${p.features[0].toLowerCase()})`).join(', ')
 
 const STATIC: Record<string, PageMeta> = {
   '/': {
-    title: 'Eldermin — School Management Software for Schools in Pakistan',
+    title: 'Eldermin — School ERP for Admissions, Fees, Academics & Parents',
     description:
       'One school management system for admissions, fee collection, attendance, academics, HR and parent communication. Explore the platform and book a school demo.',
     path: '/',
@@ -120,6 +132,28 @@ const STATIC: Record<string, PageMeta> = {
     title: 'Privacy Policy | Eldermin',
     description: 'How Eldermin collects, uses and protects information.',
     path: '/legal',
+  },
+  '/school-management-software-pakistan': {
+    title: 'School Management Software in Pakistan | Eldermin',
+    description: `School management software for schools in Pakistan: admissions, fee challans and collection, attendance, results, HR and a parent portal in one system.${
+      pricedPlans[0] ? ` Plans from PKR ${pricedPlans[0].annual} a year.` : ''
+    }`,
+    path: '/school-management-software-pakistan',
+    jsonLd: [software, breadcrumb('School management software', '/school-management-software-pakistan')],
+  },
+  '/school-fee-management-software': {
+    title: 'School Fee Management Software: Challans & Defaulters | Eldermin',
+    description:
+      'Set up fee heads, generate fee challans in bulk, record payments with receipts and follow up defaulters with reminders and instalment plans. Class-wise fee reports for owners.',
+    path: '/school-fee-management-software',
+    jsonLd: [breadcrumb('School fee management software', '/school-fee-management-software')],
+  },
+  '/islamic-school-management-software': {
+    title: 'Islamic School Software: Qaida, Nazra & Tarbiyah | Eldermin',
+    description:
+      'School management software for Islamic schools: Noorani Qaida and Nazra progress with Sabaq, Sabqi and Manzil, Tarbiyah assessments, Islamic funds and Hijri dates, alongside fees and academics.',
+    path: '/islamic-school-management-software',
+    jsonLd: [breadcrumb('Islamic school management software', '/islamic-school-management-software')],
   },
   '/wizard': {
     title: 'Get Started with Eldermin',
@@ -182,4 +216,10 @@ export function pageMeta(pathname: string): PageMeta {
 /** Every page that should be prerendered and listed in the sitemap. */
 export function indexablePaths(): string[] {
   return [...Object.entries(STATIC).filter(([, m]) => !m.noindex).map(([p]) => p), ...articles.map((a) => articlePath(a.slug))]
+}
+
+// Every landing page in src/data/landing.ts must have its own entry above (title and description written
+// for search); fail loudly at build time rather than ship one with the Not Found title.
+for (const p of landingPages) {
+  if (!STATIC[p.path]) throw new Error(`src/seo/meta.ts: no meta for landing page ${p.path}`)
 }

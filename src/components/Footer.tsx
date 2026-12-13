@@ -20,6 +20,9 @@ export default function Footer() {
                 <li><Link to="/modules" className="hover:text-gold transition-colors">All 17 modules</Link></li>
                 <li><Link to="/pricing" className="hover:text-gold transition-colors">Plans & pricing</Link></li>
                 <li><Link to="/product#teachers" className="hover:text-gold transition-colors">Teachers mobile app</Link></li>
+                <li><Link to="/school-management-software-pakistan" className="hover:text-gold transition-colors">School management software</Link></li>
+                <li><Link to="/school-fee-management-software" className="hover:text-gold transition-colors">Fee management</Link></li>
+                <li><Link to="/islamic-school-management-software" className="hover:text-gold transition-colors">For Islamic schools</Link></li>
                 <li><a href="https://app.eldermin.com/login" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">School sign in ↗</a></li>
               </ul>
             </div>
