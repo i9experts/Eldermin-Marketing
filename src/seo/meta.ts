@@ -162,6 +162,13 @@ const STATIC: Record<string, PageMeta> = {
     path: '/school-management-system-karachi',
     jsonLd: [breadcrumb('School management system in Karachi', '/school-management-system-karachi')],
   },
+  '/preschool-montessori-software': {
+    title: 'Pre-school & Montessori Software for Early Years | Eldermin',
+    description:
+      'Early years software for pre-schools and Montessori classes: observations and learning stories, Montessori materials and work records, daily care records, weekly plans and SNC ECE worksheets.',
+    path: '/preschool-montessori-software',
+    jsonLd: [breadcrumb('Pre-school and Montessori software', '/preschool-montessori-software')],
+  },
   '/wizard': {
     title: 'Get Started with Eldermin',
     description: 'Tell us about your school to start with Eldermin.',

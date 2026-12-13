@@ -79,6 +79,7 @@ export const landingPages: LandingPage[] = [
           { to: '/school-fee-management-software', label: 'How fee management works in Eldermin' },
           { to: '/islamic-school-management-software', label: 'Eldermin for Islamic schools' },
           { to: '/school-management-system-karachi', label: 'For schools in Karachi' },
+          { to: '/preschool-montessori-software', label: 'For pre-schools and Montessori' },
         ],
       },
       {
@@ -341,6 +342,95 @@ export const landingPages: LandingPage[] = [
     related: [
       { to: '/school-management-software-pakistan', label: 'School management software for Pakistan' },
       { to: '/pricing', label: 'Plans and pricing' },
+      { to: '/contact?intent=demo', label: 'Book a demo' },
+    ],
+  },
+  {
+    path: '/preschool-montessori-software',
+    crumb: 'Pre-school & Montessori',
+    eyebrow: 'Early years · Pre-school · Montessori',
+    h1: 'Software for pre-schools and Montessori classes',
+    lead:
+      'Young children are not taught or assessed like Class 5. Eldermin’s Early Years tools are built around observation, play and care — with Montessori materials, learning stories and daily care records — and sit inside the same system as fees, admissions and the rest of your school.',
+    sections: [
+      {
+        h: 'Observe, don’t just mark',
+        ul: [
+          'Record a quick observation in the moment, or a fuller one when there is time.',
+          'Write learning stories with guided prompts: what happened, what learning you noticed, the interests the child showed and what comes next.',
+          'Follow each child’s development on a progression scale, using the stage names your school chooses.',
+          'Build a portfolio for every child.',
+        ],
+      },
+      {
+        h: 'Montessori, the way it is taught',
+        p: 'Keep a catalogue of your Montessori materials across Practical Life, Sensorial, Language, Mathematics and Culture, each with its age range, direct and indirect aims, control of error and presentation steps. Record each child’s work with the materials, so the guide can see who is ready for the next presentation.',
+      },
+      {
+        h: 'Plan the week and the room',
+        ul: [
+          'An experience library: activities with their learning intent, developmental domains and age range, ideas to support or extend, and what to look for.',
+          'A weekly provision plan built from those experiences.',
+          'The learning environment: each area of the room, what is on offer there now and notes on how it is being used.',
+        ],
+      },
+      {
+        h: 'Care, recorded as it happens',
+        p: 'Record each child’s day: mood on arrival and departure, meals and water, naps, toileting, any medication given and minor injuries, and health observations. Each day’s record stays on the child’s profile.',
+      },
+      {
+        h: 'Support plans and insights',
+        ul: [
+          'When a teacher notices a pattern, describe it in plain words, agree strategies to try and add review notes over time.',
+          'See how many children were observed in the last seven days, which developmental domains are getting attention, and which areas of the room need a look.',
+        ],
+      },
+      {
+        h: 'Worksheets for little hands',
+        p: 'Make printable worksheets with tracing, counting and matching activities, and tag each one to the Single National Curriculum’s Early Childhood Education standards — domain, skill and indicator — so you always know which standard it practises.',
+      },
+      {
+        h: 'Parents see what you choose to share',
+        p: 'In the Eldermin parent app, parents see the portfolio entries and observations the school shares with them. Nothing is shared until a teacher decides it should be.',
+      },
+      {
+        h: 'Part of the whole school',
+        p: 'Pre-school sits in the same system as admissions, fee challans and collection, attendance and staff — and when children move up to Class 1, their record moves with them.',
+        links: [
+          { to: '/school-management-software-pakistan', label: 'School management software for Pakistan' },
+          { to: '/school-fee-management-software', label: 'Fee management' },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Is it only for Montessori schools?',
+        a: 'No. Observations, learning stories, the experience library, care records and weekly plans suit any early-years approach. The Montessori materials catalogue and work records are there for schools and classes that use them.',
+      },
+      {
+        q: 'Does it follow the Single National Curriculum?',
+        a: 'Worksheets can be tagged to the SNC Early Childhood Education standards by domain, skill and indicator. The stage names on each child’s progression scale are set by your school.',
+      },
+      {
+        q: 'Can parents see everything we record?',
+        a: 'No. Parents see only the portfolio entries and observations the school shares with them in the parent app.',
+      },
+      {
+        q: 'How do we add Early Years to our plan?',
+        a: 'Ask about Early Years when you book a demonstration. The team will show you the tools with your own classes and discuss which plan fits.',
+      },
+    ],
+    urdu: {
+      h: 'اردو میں مختصراً',
+      p: [
+        'پلے گروپ، نرسری اور کے جی کے بچوں کو نمبروں سے نہیں، مشاہدے سے سمجھا جاتا ہے۔ ہر بچے کی لرننگ اسٹوری، پورٹ فولیو اور مونٹیسوری میٹیریل کے کام کا ریکارڈ ایک جگہ۔',
+        'روز کا حال بھی: بچہ کس موڈ میں آیا، کیا کھایا، کتنا سویا، کوئی دوا دی گئی یا نہیں۔',
+        'ٹریسنگ، گنتی اور جوڑ ملانے والی ورک شیٹس بنائیں۔ والدین ایپ پر وہی دیکھتے ہیں جو آپ شیئر کریں۔ ڈیمو بُک کریں۔',
+      ],
+    },
+    related: [
+      { to: '/school-management-software-pakistan', label: 'School management software for Pakistan' },
+      { to: '/school-management-system-karachi', label: 'For Karachi schools' },
       { to: '/contact?intent=demo', label: 'Book a demo' },
     ],
   },
