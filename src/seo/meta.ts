@@ -112,7 +112,7 @@ const STATIC: Record<string, PageMeta> = {
   '/resources': {
     title: 'Guides for School Owners and Principals | Eldermin',
     description:
-      'Practical guides for choosing a school ERP, preparing your team for a new system and bringing character into the student record.',
+      'Practical guides for school owners and principals: choosing a school ERP, cutting fee defaulters, preparing your team for a new system and bringing character into the student record.',
     path: '/resources',
   },
   '/about': {

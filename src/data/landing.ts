@@ -150,6 +150,7 @@ export const landingPages: LandingPage[] = [
           'Agree a payment plan with a family, split the balance into instalments and mark each one paid or missed.',
           'Parents can see their child’s dues in the parent portal, so the amount is never a surprise.',
         ],
+        links: [{ to: '/resources/reduce-fee-defaulters', label: 'Guide: how to cut fee defaulters before the new session' }],
       },
       {
         h: 'Reports the owner and principal can use',
