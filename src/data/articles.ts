@@ -60,7 +60,7 @@ export const articles: Article[] = [
       { p: 'A whole-child view helps a school consider learning alongside behaviour, responsibility and personal growth.' },
       { h: 'Record observations with context', p: "Use specific, observable descriptions. Separate the action observed from assumptions about a child's intention or personality." },
       { h: 'Support development, not labelling', p: 'Records should help teachers recognise progress, coordinate support and agree constructive next steps with families.' },
-      { h: 'Make values practical', p: "For Tarbiyah-oriented schools, link values to everyday responsibilities and habits. Hifz, Nazrah and Salah records can support follow-up without claiming to measure a learner's sincerity or spiritual worth." },
+      { h: 'Make values practical', p: "For Tarbiyah-oriented schools, link values to everyday responsibilities and habits. Qaida and Nazrah progress records can support follow-up without claiming to measure a learner's sincerity or spiritual worth." },
       { h: 'Review access thoughtfully', p: "Agree which staff need access to sensitive observations. Keep conversations respectful and focused on the child's growth." },
     ],
   },

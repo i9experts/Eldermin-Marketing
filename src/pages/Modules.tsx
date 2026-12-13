@@ -45,7 +45,7 @@ export default function Modules() {
                   id="module-search"
                   value={search}
                   onChange={e => setSearch(e.target.value)}
-                  placeholder="Try fees, homework, Hifz or attendance…"
+                  placeholder="Try fees, homework, Nazrah or attendance…"
                   className="w-full border border-line rounded-lg pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-navy/20"
                 />
               </div>
