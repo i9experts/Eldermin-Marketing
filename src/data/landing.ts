@@ -1,7 +1,8 @@
 /**
  * Search landing pages. Every claim here must be true of the live product (checked against the app) or
  * already stated elsewhere on this site — these pages are what a school owner reads before a demo.
- * Not live yet, so never claimed: WhatsApp/SMS fee reminders, online fee payment, bulk data import tools.
+ * Not live yet, so never claimed: WhatsApp/SMS fee reminders, online fee payment, bulk data import tools,
+ * Salah attendance, a dedicated Hifz memorisation tracker.
  */
 import { plans } from './pricing'
 
@@ -72,9 +73,12 @@ export const landingPages: LandingPage[] = [
           'Fees in rupees, with fee heads, due dates, late fees, concessions and bank fee challans.',
           'Academic years and terms, classes and sections, and more than one campus on the Enterprise plan.',
           'Class diary and exam papers can be written in Urdu as well as English.',
-          'For Islamic schools: Salah attendance, Hifz and Nazrah progress, Tarbiyah reporting and prayer-time-aware timetables.',
+          'For Islamic schools: Qaida and Nazra progress, Tarbiyah reporting, Islamic funds and timetables with prayer periods.',
         ],
-        links: [{ to: '/school-fee-management-software', label: 'How fee management works in Eldermin' }],
+        links: [
+          { to: '/school-fee-management-software', label: 'How fee management works in Eldermin' },
+          { to: '/islamic-school-management-software', label: 'Eldermin for Islamic schools' },
+        ],
       },
       {
         h: 'Moving from registers and spreadsheets',
@@ -97,7 +101,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         q: 'Is Eldermin only for Islamic schools?',
-        a: 'No. Eldermin serves any school that wants to connect operations, academics and student development. Islamic schools can also use the Tarbiyah, Hifz, Nazrah and Salah tools.',
+        a: 'No. Eldermin serves any school that wants to connect operations, academics and student development. Islamic schools can also use the Qaida, Nazra and Tarbiyah tools.',
       },
       {
         q: 'Can we see it before deciding?',
@@ -191,6 +195,81 @@ export const landingPages: LandingPage[] = [
     related: [
       { to: '/school-management-software-pakistan', label: 'School management software for Pakistan' },
       { to: '/pricing', label: 'Plans and pricing' },
+      { to: '/contact?intent=demo', label: 'Book a demo' },
+    ],
+  },
+  {
+    path: '/islamic-school-management-software',
+    crumb: 'Islamic schools',
+    eyebrow: 'For Islamic schools',
+    h1: 'School management software for Islamic schools',
+    lead:
+      'Run fees, admissions and academics, and follow every child’s Qur’an and Tarbiyah progress in the same system — so the school’s purpose is part of its records, not kept in a separate register.',
+    sections: [
+      {
+        h: 'Qur’an programmes: Qaida, Tajweed and Nazra',
+        ul: [
+          'Noorani Qaida across its 16 Takhtis: record each attempt, note Tajweed points, and see where every child is and who needs help.',
+          'Nazra (Qur’an reading) para by para across all 30 Paras, with a daily diary of Sabaq, Sabqi and Manzil.',
+          'Quick recording for teachers during the lesson, instead of filling a register afterwards.',
+          'Printable Qaida and Nazra progress reports for parents and the school file.',
+        ],
+      },
+      {
+        h: 'Tarbiyah: character alongside results',
+        p: 'Teachers assess twelve character traits each period — Sidq, Amanah, Adab, Ihsan, Sabr, Tawadu’, Shukr, Ukhuwwah, Ijtihad, Nazafah, Itqan and Tawakkul — and the school sees reports by student, class and whole school. Behaviour records, counselling sessions and support plans sit in the same place, so follow-up is agreed and tracked, not forgotten.',
+        links: [{ to: '/resources/character-and-the-student-record', label: 'Bringing character into the student record' }],
+      },
+      {
+        h: 'Parents see the same progress',
+        p: 'In the Eldermin parent app, parents can follow their child’s Qaida and Nazra journey, the daily diary and the teacher’s remarks, alongside behaviour and Tarbiyah, attendance, homework and results. The school chooses which features parents can see.',
+      },
+      {
+        h: 'Islamic funds, Hijri dates and prayer times',
+        ul: [
+          'Record Zakat, Sadaqah, Waqf, Lillah, Khums and Fitrana as separate funds, apart from fee income.',
+          'Show Hijri dates alongside Gregorian dates, if your school chooses.',
+          'Build timetables with prayer periods in the school day.',
+        ],
+      },
+      {
+        h: 'And the rest of the school',
+        p: 'The same system runs admissions, fee challans and collection, attendance, syllabus coverage, assessments and report cards, staff, HR and payroll. A student who studies only Qaida or Hifz this term, with no written exams, still gets a report card that says “No academic marks on record” instead of a misleading zero.',
+        links: [
+          { to: '/school-management-software-pakistan', label: 'School management software for Pakistan' },
+          { to: '/school-fee-management-software', label: 'Fee management' },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Does Eldermin track Hifz?',
+        a: 'Eldermin tracks Qur’an reading (Nazra) para by para with a daily Sabaq, Sabqi and Manzil diary — the same structure Hifz classes use. A dedicated Hifz memorisation tracker is not part of the product today, so bring your Hifz programme to the demonstration and we will show you what fits.',
+      },
+      {
+        q: 'Is Eldermin only for Islamic schools?',
+        a: 'No. Eldermin serves any school that wants to connect operations, academics and student development. Islamic schools also use the Qaida, Nazra and Tarbiyah tools.',
+      },
+      {
+        q: 'Does Eldermin calculate Zakat?',
+        a: 'No. Eldermin records Zakat, Sadaqah and other Islamic funds separately so they are never mixed with fee income. How Zakat is assessed and distributed stays with your school and its scholars.',
+      },
+      {
+        q: 'Do the Tarbiyah scores judge a child’s faith?',
+        a: 'No. Tarbiyah records describe what teachers observe — manners, responsibility, effort — to support a child’s growth and a conversation with the family. They do not claim to measure sincerity or a child’s worth.',
+      },
+    ],
+    urdu: {
+      h: 'اردو میں مختصراً',
+      p: [
+        'قاعدہ، تجوید اور ناظرہ — ہر بچے کی پیش رفت ایک جگہ۔ تختی بہ تختی قاعدہ، پارہ بہ پارہ ناظرہ، اور روز کا سبق، سبقی اور منزل۔',
+        'صدق، امانت، ادب اور صبر جیسی بارہ خوبیوں پر تربیت کا ریکارڈ، اور اسی سسٹم میں فیس، داخلہ اور رزلٹ بھی۔',
+        'والدین ایپ پر بچے کا قرآن کا سفر اور ٹیچر کے ریمارکس دیکھ سکتے ہیں۔ اپنے اسکول کے لیے ڈیمو بُک کریں۔',
+      ],
+    },
+    related: [
+      { to: '/school-management-software-pakistan', label: 'School management software for Pakistan' },
+      { to: '/modules?category=Students', label: 'Student modules' },
       { to: '/contact?intent=demo', label: 'Book a demo' },
     ],
   },

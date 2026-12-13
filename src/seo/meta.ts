@@ -148,6 +148,13 @@ const STATIC: Record<string, PageMeta> = {
     path: '/school-fee-management-software',
     jsonLd: [breadcrumb('School fee management software', '/school-fee-management-software')],
   },
+  '/islamic-school-management-software': {
+    title: 'Islamic School Software: Qaida, Nazra & Tarbiyah | Eldermin',
+    description:
+      'School management software for Islamic schools: Noorani Qaida and Nazra progress with Sabaq, Sabqi and Manzil, Tarbiyah assessments, Islamic funds and Hijri dates, alongside fees and academics.',
+    path: '/islamic-school-management-software',
+    jsonLd: [breadcrumb('Islamic school management software', '/islamic-school-management-software')],
+  },
   '/wizard': {
     title: 'Get Started with Eldermin',
     description: 'Tell us about your school to start with Eldermin.',
